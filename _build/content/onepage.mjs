@@ -218,7 +218,7 @@ const awards = section({
     <div>
       <h3 class="item-title">[[Research Grant, USD 250,000 · Principal Investigator||Tài trợ nghiên cứu 250.000 USD · Chủ nhiệm đề tài]] <span class="tag tag--accent">VinUni CEI</span></h3>
       <p>[[Awarded by the VinUniversity Center for Environmental Intelligence (Grant VUNI.CEI.FS_0011) for <em>“Smart Low-Cost Air Quality Monitoring System for Urban Environments: A Case Study in Ha Noi”</em>, 30 months (April 2026 to September 2028), combining low-cost sensing, renewable-powered IoT, AI and cybersecurity.||Do Trung tâm Trí tuệ Môi trường, Trường Đại học VinUni (CEI) tài trợ (mã VUNI.CEI.FS_0011) cho đề tài <em>“Hệ thống giám sát chất lượng không khí thông minh, chi phí thấp cho đô thị: nghiên cứu điển hình tại Hà Nội”</em>, thời gian 30 tháng (04/2026 đến 09/2028), kết hợp cảm biến chi phí thấp, IoT dùng năng lượng tái tạo, AI và an ninh mạng.]]</p>
-      <p class="link-row"><a class="doc-link" href="/assets/evidence/cei-grant-fs0011-approval.jpg" target="_blank" rel="noopener">[[Approval notice ↗||Thông báo phê duyệt ↗]]</a></p>
+      <p class="link-row"><a class="doc-link" href="/assets/evidence/cei-grant-fs0011.pdf" target="_blank" rel="noopener">[[Approval notice ↗||Thông báo phê duyệt ↗]]</a></p>
     </div>
   </li>
   <li>
@@ -460,21 +460,21 @@ const PUBLIC_SECTOR_APPROVED = true; // approved by the owner, 22/11/2026
 
 const SERVICE = [
   ['[[Editorial Appointments||Hội đồng biên tập]]', [
-    { ev: [['[[Confirmation||Thư xác nhận]]', 'wireless-networks-editorial-board.jpg']], key: true, year: '[[2026–present||2026–nay]]', title: '[[Editorial Board Member||Thành viên Hội đồng Biên tập]]',
+    { ev: [['[[Confirmation||Thư xác nhận]]', 'wireless-networks-editorial-board.png']], key: true, year: '[[2026–present||2026–nay]]', title: '[[Editorial Board Member||Thành viên Hội đồng Biên tập]]',
       org: '<i>Wireless Networks</i> (Springer Nature)', url: 'https://link.springer.com/journal/11276/editorial-board',
       text: '[[Editorial board of the Springer Nature journal on wireless networking, since July 2026.||Hội đồng biên tập tạp chí về mạng không dây của Springer Nature, từ tháng 07/2026.]]' },
   ]],
   ['[[Conference Leadership &amp; TPC||Ban tổ chức &amp; Ban chương trình hội nghị]]', [
-    { ev: [['[[RIVF page||Trang RIVF]]', 'rivf-2026-track-chair.jpg'], ['EDAS', 'edas-tpc-roles.jpg']], key: true, year: '2026', title: '[[Track Chair, Cyber-Security, Cryptography &amp; Blockchain||Trưởng tiểu ban An ninh mạng, Mật mã &amp; Blockchain]]',
+    { ev: [['[[RIVF page||Trang RIVF]]', 'rivf-2026-track-chair.png'], ['EDAS', 'edas-tpc-roles.png']], key: true, year: '2026', title: '[[Track Chair, Cyber-Security, Cryptography &amp; Blockchain||Trưởng tiểu ban An ninh mạng, Mật mã &amp; Blockchain]]',
       org: 'RIVF 2026', url: 'https://rivf2026.org/committee.html',
       text: '[[Leading paper review and the programme for the track.||Phụ trách phản biện và chương trình của tiểu ban.]]' },
     { year: '2026', title: '[[Publicity Committee Member||Thành viên Ban Truyền thông]]',
       org: 'IEEE ITNAC 2026', url: 'https://itnac.org.au/2026/committee',
       text: '[[Promoting the conference to the research community.||Quảng bá hội nghị tới cộng đồng nghiên cứu.]]' },
-    { ev: [['EDAS', 'edas-tpc-roles.jpg']], year: '2026', title: '[[TPC Member, CISS Symposium||Thành viên Ban Chương trình (TPC), tiểu ban CISS]]',
+    { ev: [['EDAS', 'edas-tpc-roles.png']], year: '2026', title: '[[TPC Member, CISS Symposium||Thành viên Ban Chương trình (TPC), tiểu ban CISS]]',
       org: 'IEEE GLOBECOM 2026',
       text: '[[Reviewing submissions to the Communication &amp; Information System Security Symposium.||Phản biện bài nộp cho tiểu ban An ninh Hệ thống Truyền thông &amp; Thông tin (CISS).]]' },
-    { ev: [['EDAS', 'edas-tpc-roles.jpg']], year: '2027', title: '[[TPC Reviewer, CQRM and IoT &amp; Sensor Networks||Phản biện TPC, tiểu ban CQRM và IoT &amp; Mạng cảm biến]]',
+    { ev: [['EDAS', 'edas-tpc-roles.png']], year: '2027', title: '[[TPC Reviewer, CQRM and IoT &amp; Sensor Networks||Phản biện TPC, tiểu ban CQRM và IoT &amp; Mạng cảm biến]]',
       org: 'IEEE ICC 2027',
       text: '[[Invitation accepted; reviewing for the CQRM and IoT &amp; Sensor Networks symposia.||Đã nhận lời mời; phản biện cho hai tiểu ban CQRM và IoT &amp; Mạng cảm biến.]]' },
     { ev: [['[[Badge||Thẻ hội nghị]]', 'atc-2025-session-chair.jpg']], year: '2025', title: '[[Session Chair||Chủ tọa phiên]]',
@@ -482,34 +482,40 @@ const SERVICE = [
       text: '[[Chaired a technical session at the International Conference on Advanced Technologies for Communications.||Chủ tọa một phiên chuyên đề tại Hội nghị Quốc tế về Công nghệ Truyền thông Tiên tiến (ATC).]]' },
   ]],
   ['[[National Standardization||Tiêu chuẩn hóa quốc gia]]', [
-    { ev: [['[[Decision 818||QĐ 818]]', 'sc31-decision-818.jpg']], gov: true, key: true, year: '[[2026–2029||2026–2029]]', title: '[[Member, TCVN/JTC1/SC 31 Automatic Data Capture||Thành viên Tiểu ban kỹ thuật TCVN/JTC1/SC 31 Thu thập dữ liệu tự động]]',
+    { ev: [['[[Decision 818||QĐ 818]]', 'sc31-decision-818.pdf']], gov: true, key: true, year: '[[2026–2029||2026–2029]]', title: '[[Member, TCVN/JTC1/SC 31 Automatic Data Capture||Thành viên Tiểu ban kỹ thuật TCVN/JTC1/SC 31 Thu thập dữ liệu tự động]]',
       org: '[[National technical standards committee (TĐC)||Ban kỹ thuật tiêu chuẩn quốc gia (TĐC)]]',
       text: '[[Standards for automatic identification and data capture; Decision 818/QĐ-TĐC (5 June 2026), three-year term.||Tiêu chuẩn về nhận dạng và thu thập dữ liệu tự động; Quyết định 818/QĐ-TĐC (05/06/2026), nhiệm kỳ 3 năm.]]' },
-    { ev: [['[[Invitation 2167||Công văn 2167]]', 'tc307-invitation-2167.jpg']], gov: true, year: '2026', title: '[[Nominated Member, TCVN/TC 307 Blockchain and Distributed Ledger Technologies||Thành viên được đề cử, Ban kỹ thuật TCVN/TC 307 Công nghệ chuỗi khối và sổ cái phân tán]]',
+    { ev: [['[[Invitation 2167||Công văn 2167]]', 'tc307-invitation-2167.pdf']], gov: true, year: '2026', title: '[[Nominated Member, TCVN/TC 307 Blockchain and Distributed Ledger Technologies||Thành viên được đề cử, Ban kỹ thuật TCVN/TC 307 Công nghệ chuỗi khối và sổ cái phân tán]]',
       org: '[[National technical standards committee (TĐC)||Ban kỹ thuật tiêu chuẩn quốc gia (TĐC)]]',
       text: '[[Named as a member in invitation 2167/TĐC-TC (16 June 2026); the committee is being formally established.||Có tên là thành viên trong Công văn mời 2167/TĐC-TC (16/06/2026); Ban kỹ thuật đang trong quá trình thành lập chính thức.]]' },
   ]],
   ['[[Government Advisory &amp; Research Evaluation||Tư vấn &amp; đánh giá khoa học cho cơ quan nhà nước]]', [
-    { ev: [['[[Decision 146||QĐ 146]]', 'hungyen-decision-146.jpg']], gov: true, key: true, year: '2025', title: '[[Vice Chair, Provincial S&amp;T Task Identification Advisory Council||Phó Chủ tịch Hội đồng tư vấn xác định nhiệm vụ KH&amp;CN cấp tỉnh]]',
+    { ev: [['[[Decision 146||QĐ 146]]', 'hungyen-decision-146.pdf']], gov: true, key: true, year: '2025', title: '[[Vice Chair, Provincial S&amp;T Task Identification Advisory Council||Phó Chủ tịch Hội đồng tư vấn xác định nhiệm vụ KH&amp;CN cấp tỉnh]]',
       org: '[[Hưng Yên Department of Science and Technology||Sở KH&amp;CN Hưng Yên]]',
       text: '[[Task on shared databases and AI for dyke management and flood prevention; appointed by Decision 146/QĐ-SKHCN (13 Oct 2025).||Nhiệm vụ về cơ sở dữ liệu dùng chung và AI phục vụ quản lý đê điều, phòng chống lũ; theo Quyết định 146/QĐ-SKHCN (13/10/2025).]]' },
-    { ev: [['[[Decision 380||QĐ 380]]', 'lamdong-decision-380.jpg']], gov: true, year: '2026', title: '[[Council Member, Innovative Startup Recognition Appraisal Advisory Council||Thành viên Hội đồng tư vấn thẩm định công nhận khởi nghiệp sáng tạo]]',
+    { ev: [['[[Decision 380||QĐ 380]]', 'lamdong-decision-380.pdf']], gov: true, year: '2026', title: '[[Council Member, Innovative Startup Recognition Appraisal Advisory Council||Thành viên Hội đồng tư vấn thẩm định công nhận khởi nghiệp sáng tạo]]',
       org: '[[Lâm Đồng Department of Science and Technology||Sở KH&amp;CN Lâm Đồng]]',
       text: '[[Appraisal of applications for innovative-startup recognition; appointed by Decision 380/QĐ-SKHCN (25 Sep 2026).||Thẩm định hồ sơ công nhận khởi nghiệp sáng tạo; theo Quyết định 380/QĐ-SKHCN (25/09/2026).]]' },
-    { ev: [['[[Decision 383||QĐ 383]]', 'lamdong-decision-383.jpg']], gov: true, year: '2026', title: '[[Council Member, Innovation Funding Evaluation Council||Thành viên Hội đồng đánh giá hỗ trợ đổi mới sáng tạo]]',
+    { ev: [['[[Decision 383||QĐ 383]]', 'lamdong-decision-383.pdf']], gov: true, year: '2026', title: '[[Council Member, Innovation Funding Evaluation Council||Thành viên Hội đồng đánh giá hỗ trợ đổi mới sáng tạo]]',
       org: '[[Lâm Đồng Department of Science and Technology||Sở KH&amp;CN Lâm Đồng]]',
       text: '[[Evaluation of innovation-funding tasks in AI, ISO 22000:2018, traceability, productivity and quality; appointed by Decision 383/QĐ-SKHCN (25 Sep 2026).||Đánh giá các nhiệm vụ hỗ trợ đổi mới sáng tạo về AI, ISO 22000:2018, truy xuất nguồn gốc, năng suất và chất lượng; theo Quyết định 383/QĐ-SKHCN (25/09/2026).]]' },
+    { ev: [['[[Decision 1708||QĐ 1708]]', 'tdc-decision-1708.pdf']], gov: true, year: '2026', title: '[[Member, Working Group of the Steering Committee for Digital Transformation and Project 06||Thành viên Tổ công tác giúp việc Ban Chỉ đạo chuyển đổi số và triển khai Đề án 06]]',
+      org: '[[National Committee for Standards, Metrology and Quality (TĐC)||Ủy ban Tiêu chuẩn Đo lường Chất lượng Quốc gia (TĐC)]]',
+      text: '[[Drafting programmes, plans and reports for the Steering Committee and monitoring digital-transformation and Project 06 tasks across the Committee’s units; appointed by Decision 1708/QĐ-TĐC (15 Nov 2026).||Xây dựng chương trình, kế hoạch, báo cáo phục vụ Ban Chỉ đạo; theo dõi, đôn đốc các nhiệm vụ chuyển đổi số và Đề án 06 tại các đơn vị thuộc Ủy ban; theo Quyết định 1708/QĐ-TĐC (15/11/2026).]]' },
   ]],
   ['[[Government &amp; Technical Assessment||Đánh giá kỹ thuật cho cơ quan nhà nước]]', [
-    { ev: [['[[Decision 4195||QĐ 4195]]', 'mps-v04-decision-4195.jpg'], ['7376', 'mps-v04-decision-7376.jpg'], ['266', 'mps-v04-decision-266.jpg'], ['268', 'mps-v04-decision-268.jpg']], gov: true, key: true, tags: ['QCVN 06', 'QCVN 135 (QCVN 11)'], year: '2025–2026', title: '[[Assessment Team Member, Conformity Assessment||Thành viên Đoàn đánh giá năng lực tổ chức đánh giá sự phù hợp]]',
+    { ev: [['[[Decision 4195||QĐ 4195]]', 'mps-v04-decision-4195.pdf'], ['7376', 'mps-v04-decision-7376.pdf'], ['266', 'mps-v04-decision-266.pdf'], ['268', 'mps-v04-decision-268.pdf']], gov: true, key: true, tags: ['QCVN 06', 'QCVN 135 (QCVN 11)'], year: '2025–2026', title: '[[Assessment Team Member, Conformity Assessment||Thành viên Đoàn đánh giá năng lực tổ chức đánh giá sự phù hợp]]',
       org: '[[Ministry of Public Security (V04)||Bộ Công an (V04)]]',
       text: '[[Four assessment assignments under QCVN 06 and QCVN 135 (QCVN 11), covering testing and certification capability for IP surveillance cameras and testing of vehicle journey-monitoring and driver-image devices.||Bốn đợt đánh giá theo quyết định, theo QCVN 06 và QCVN 135 (QCVN 11), về năng lực thử nghiệm, chứng nhận camera giám sát IP và thử nghiệm thiết bị giám sát hành trình, ghi nhận hình ảnh người lái xe.]]' },
+    { ev: [['[[Invitation 8197||Giấy mời 8197]]', 'mps-inspection-invitation-8197.jpg']], gov: true, year: '2026', title: '[[Inspection Team Member, MPS-designated Conformity Assessment Bodies||Thành viên Đoàn kiểm tra tổ chức đánh giá sự phù hợp do Bộ Công an chỉ định]]',
+      org: '[[Department of Science, Strategy and History of Public Security, Ministry of Public Security||Cục Khoa học, Chiến lược và Lịch sử Công an, Bộ Công an]]',
+      text: '[[Inspecting legal compliance of a designated conformity assessment body (December 2026), at the Department’s invitation (8197/GM-KHCLLSCA, 26 Nov 2026).||Kiểm tra sự tuân thủ quy định pháp luật của tổ chức đánh giá sự phù hợp được chỉ định (tháng 12/2026), theo Giấy mời 8197/GM-KHCLLSCA (26/11/2026).]]' },
   ]],
   ['[[Judging &amp; Community Engagement||Giám khảo &amp; hoạt động cộng đồng]]', [
-    { ev: [['[[Plan 117||Kế hoạch 117]]', 'hungyen-workshop-plan-117.jpg'], ['[[Letter 350||Công văn 350]]', 'hungyen-workshop-letter-350.jpg']], gov: true, year: '2026', title: '[[Contributor, Provincial Scientific Workshop on S&amp;T and Innovation for Non-traditional Security||Tham gia Hội thảo khoa học cấp tỉnh “Khoa học công nghệ và đổi mới sáng tạo bảo đảm an ninh phi truyền thống trong kỷ nguyên số”]]',
+    { ev: [['[[Plan 117||Kế hoạch 117]]', 'hungyen-workshop-plan-117.pdf'], ['[[Letter 350||Công văn 350]]', 'hungyen-workshop-letter-350.pdf']], gov: true, year: '2026', title: '[[Contributor, Provincial Scientific Workshop on S&amp;T and Innovation for Non-traditional Security||Tham gia Hội thảo khoa học cấp tỉnh “Khoa học công nghệ và đổi mới sáng tạo bảo đảm an ninh phi truyền thống trong kỷ nguyên số”]]',
       org: '[[Hưng Yên Provincial People’s Committee · VinUniversity as co-organiser||UBND tỉnh Hưng Yên · VinUni là đơn vị phối hợp tổ chức]]',
       text: '[[Workshop held 8 May 2026 under Plan 117/KH-UBND; VinUniversity contributed new research directions and international perspectives.||Hội thảo ngày 08/05/2026 theo Kế hoạch 117/KH-UBND; VinUni đóng góp các hướng nghiên cứu mới và cách tiếp cận quốc tế.]]' },
-    { ev: [['[[Letter 106||Công văn 106]]', 'youth-informatics-letter-106.jpg']], year: '2025', title: '[[Judging Panel, Northern Regional Round||Hội đồng Giám khảo Vòng Khu vực miền Bắc]]',
+    { ev: [['[[Letter 106||Công văn 106]]', 'youth-informatics-letter-106.pdf']], year: '2025', title: '[[Judging Panel, Northern Regional Round||Hội đồng Giám khảo Vòng Khu vực miền Bắc]]',
       org: '[[31st National Youth Informatics Contest (Ho Chi Minh Communist Youth Union)||Hội thi Tin học trẻ toàn quốc lần thứ 31 (Trung ương Đoàn TNCS Hồ Chí Minh)]]',
       text: '[[Judging creative-product entries as a VinUniversity lecturer, at the organisers’ invitation (letter 106-CV/KHCN).||Chấm thi sản phẩm sáng tạo với tư cách giảng viên VinUni theo lời mời của Ban Tổ chức (Công văn 106-CV/KHCN).]]' },
   ]],
