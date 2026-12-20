@@ -12,7 +12,7 @@ export const NAV = [
   ['biography', '[[Biography||Tiểu sử]]'],
   ['education', '[[Education||Học vấn]]'],
   ['awards', '[[Awards||Giải thưởng]]'],
-  ['service', '[[Impact||Đóng góp]]'],
+  ['service', '[[Contributions||Đóng góp]]'],
   ['professional-experience', '[[Experience||Kinh nghiệm]]'],
   ['teaching', '[[Teaching||Giảng dạy]]'],
   ['areas-of-interest', '[[Interests||Lĩnh vực]]'],
