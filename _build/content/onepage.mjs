@@ -12,7 +12,7 @@ export const NAV = [
   ['biography', '[[Biography||Tiểu sử]]'],
   ['education', '[[Education||Học vấn]]'],
   ['awards', '[[Awards||Giải thưởng]]'],
-  ['service', '[[Service||Đóng góp]]'],
+  ['service', '[[Impact||Đóng góp]]'],
   ['professional-experience', '[[Experience||Kinh nghiệm]]'],
   ['teaching', '[[Teaching||Giảng dạy]]'],
   ['areas-of-interest', '[[Interests||Lĩnh vực]]'],
@@ -449,7 +449,7 @@ const publications = section({
 </div>`,
 });
 
-/* --------------------------------------- 07b Professional Service & Engagement */
+/* ------------------------------- 07b Impact & Contributions */
 
 // Items marked `gov: true` involve state agencies. They stay out of the build
 // until the owner approves them for public display: then set this to true.
@@ -541,8 +541,8 @@ const featureCard = ({ year, title, org, url, text, label, ev, tags }) => `<li c
 const serviceCard = ({ year, title, org, url, text, ev }) => `<li class="svc-card"><p class="svc-kind">${year} · ${org}</p><h4 class="svc-card-title">${title}</h4><p class="svc-text">${text}${officialLink(url)}</p>${evidenceLinks(ev)}</li>`;
 
 const service = section({
-  id: 'service', title: '[[Professional Service &amp; Engagement||Đóng góp cho Khoa học &amp; Xã hội]]', tone: 'ivory',
-  lede: '[[Editorial, conference, standards and public-sector advisory work in service of the research community.||Cống hiến cho cộng đồng khoa học quốc tế, hệ thống tiêu chuẩn quốc gia và công tác quản lý nhà nước.]]',
+  id: 'service', title: '[[Impact &amp; Contributions||Đóng góp cho Khoa học &amp; Xã hội]]', tone: 'ivory',
+  lede: '[[Shaping international research, national standards and digital government: from editorial and conference leadership to standards committees, government councils and international delegations.||Cống hiến cho cộng đồng khoa học quốc tế, hệ thống tiêu chuẩn quốc gia, công tác quản lý nhà nước và hợp tác quốc tế: từ hội đồng biên tập, ban tổ chức hội nghị đến ban kỹ thuật tiêu chuẩn, hội đồng tư vấn nhà nước và các đoàn công tác quốc tế.]]',
   body: `
 <ul class="svc-features">
   ${FEATURED.map(featureCard).join('\n  ')}
