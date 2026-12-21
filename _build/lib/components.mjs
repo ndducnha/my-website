@@ -20,6 +20,10 @@ const CSP = [
   "object-src 'none'",
   "base-uri 'self'",
   "form-action 'self'",
+  "frame-src 'none'",
+  "worker-src 'none'",
+  "manifest-src 'self'",
+  'upgrade-insecure-requests',
 ].join('; ');
 
 const FONTS = 'https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap';
@@ -33,13 +37,16 @@ export function personJsonLd(lang) {
     url: SITE.url + '/',
     image: abs('/assets/img/portrait-828.jpg'),
     jobTitle: L(SITE.jobTitle, lang),
-    worksFor: { '@type': 'CollegeOrUniversity', name: 'VinUniversity', url: 'https://vinuni.edu.vn' },
+    worksFor: [
+      { '@type': 'CollegeOrUniversity', name: 'VinUniversity', url: 'https://vinuni.edu.vn' },
+      { '@type': 'GovernmentOrganization', name: 'National Center for Barcode and Traceability (NCBT)' },
+    ],
     alumniOf: [
       { '@type': 'CollegeOrUniversity', name: 'Deakin University' },
       { '@type': 'CollegeOrUniversity', name: 'Queensland University of Technology' },
       { '@type': 'CollegeOrUniversity', name: 'Posts and Telecommunications Institute of Technology' },
     ],
-    knowsAbout: ['Cybersecurity', 'Artificial intelligence', 'Post-quantum cryptography', 'IoT security', 'Network security'],
+    knowsAbout: ['AI for cybersecurity', 'Post-quantum cryptography', 'Electronic labels', 'Product traceability', 'GS1 standards', 'IoT security', 'Network security'],
     sameAs: PROFILES.map((p) => p.url),
   };
 }

@@ -6,7 +6,7 @@
 import { mkdirSync, writeFileSync, rmSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { SITE } from './content/site.mjs';
+import { SITE, EMAIL } from './content/site.mjs';
 import { NAV, body } from './content/onepage.mjs';
 import { LANGS, HOME, pick, t } from './lib/i18n.mjs';
 import { layout, personJsonLd } from './lib/components.mjs';
@@ -86,4 +86,12 @@ Allow: /
 Sitemap: ${SITE.url}/sitemap.xml
 `);
 
-console.log('Built /, /vi/, /en/ (redirect) and /404.html.');
+// RFC 9116. Jekyll skips dot-directories, so _config.yml lists .well-known under `include`.
+const expires = new Date(Date.now() + 365 * 864e5).toISOString().slice(0, 10) + 'T00:00:00.000Z';
+write('/.well-known/security.txt', `Contact: mailto:${EMAIL.personal}
+Expires: ${expires}
+Preferred-Languages: en, vi
+Canonical: ${SITE.url}/.well-known/security.txt
+`);
+
+console.log('Built /, /vi/, /en/ (redirect), /404.html and /.well-known/security.txt.');
