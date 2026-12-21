@@ -143,7 +143,6 @@ const biography = section({
 </div>
 <div class="sub-block">
   <h3 class="sub-heading">[[Industry Roles||Vai trò doanh nghiệp]]</h3>
-  <p class="note">[[Held in a personal capacity and kept separate from my public-sector duties at NCBT.||Là hoạt động cá nhân, tách biệt với nhiệm vụ công vụ tại NCBT.]]</p>
   <ul class="rows industry-list">
     ${INDUSTRY_ROLES.map(([role, org, text, ev]) => `<li class="row-2"><p class="row-label">${role}</p><p><strong>${org}</strong> · ${text}${ev ? ` <a href="${ev}" target="_blank" rel="noopener">[[Info ↗||Thông tin ↗]]</a>` : ''}</p></li>`).join('\n    ')}
   </ul>

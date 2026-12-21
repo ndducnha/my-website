@@ -242,7 +242,6 @@ main:focus { outline: none; }
 .pillar-num { font-size: .8125rem; font-weight: 500; color: var(--bronze-text); font-variant-numeric: tabular-nums; margin-bottom: var(--s-2); }
 .pillar-title { font-family: var(--serif); font-size: 1.3125rem; font-weight: 500; line-height: 1.25; margin-bottom: var(--s-3); }
 .pillar > p:not(.pillar-num):not(.link-row) { font-size: .9375rem; color: var(--ink-2); }
-.sub-block > .note { margin: calc(-1 * var(--s-3)) 0 var(--s-4); }
 .industry-list p:last-child { font-size: .9375rem; color: var(--ink-2); }
 .industry-list strong { color: var(--ink); font-weight: 500; }
 
