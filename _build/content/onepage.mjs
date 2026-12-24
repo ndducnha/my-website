@@ -15,11 +15,9 @@ export const NAV = [
   ['service', '[[Contributions||Đóng góp]]'],
   ['professional-experience', '[[Experience||Kinh nghiệm]]'],
   ['teaching', '[[Teaching||Giảng dạy]]'],
-  ['areas-of-interest', '[[Interests||Lĩnh vực]]'],
   ['publications', '[[Publications||Công bố]]'],
   ['mentorship', '[[Mentorship||Hướng dẫn]]'],
-  ['work', '[[Work together||Cơ hội hợp tác]]'],
-  ['references', '[[References||Người giới thiệu]]'],
+  ['work', '[[Work with me||Hợp tác]]'],
 ].map(([id, label]) => ({ id, label }));
 
 // The three pillars of the work. They lead the hero and the Biography.
@@ -415,28 +413,13 @@ ${course({
 </ol>`,
 });
 
-/* ---------------------------------------------------------- 06 Interests */
-
-const interests = section({
-  id: 'areas-of-interest', title: '[[Areas of Interest||Lĩnh vực quan tâm]]',
-  lede: '[[Seven research frontiers, one mission: securing the intelligent future.||Bảy hướng nghiên cứu, một sứ mệnh: bảo vệ tương lai thông minh.]]',
-  body: `
-<ol class="interest-grid">
-  <li>[[Machine Learning &amp; AI in Cybersecurity||Học máy &amp; AI trong An ninh mạng]]</li>
-  <li>[[AI Applications||Các ứng dụng AI]]</li>
-  <li>[[IoT Intrusion Detection||Phát hiện xâm nhập IoT]]</li>
-  <li>[[Cryptography||Mật mã học]]</li>
-  <li>[[Next-Generation Network Security||An ninh mạng thế hệ mới]]</li>
-  <li>[[Post-Quantum Cryptography (PQC)||Mật mã hậu lượng tử (PQC)]]</li>
-  <li>[[VPN Technologies||Công nghệ VPN]]</li>
-</ol>`,
-});
-
 /* ---------------------------------------------------------- 07 Publications */
 
 const PUBS = [
   { cite: 'G. Singh, R. Pachamuthu, K. Sood, <strong>D. D. N. Nguyen</strong>, "FedProtoGuard: Communication-Efficient Federated Prototype Learning for Open-World Intrusion Detection Systems," <i>SSRN</i> preprint, 2026, doi:10.2139/ssrn.6865313.', doi: '10.2139/ssrn.6865313', bib: 'singh2026fedprotoguard' },
+  { cite: 'M. Oduro-Antwi, <strong>D. D. N. Nguyen</strong>, K. Sood, "Physically Unclonable Functions (PUF)-Based IoT Security: Challenges and Opportunities," in <i>Internet of Things Security</i>, pp. 201-217, 2026 ([[book chapter||chương sách]]).', bib: 'oduroantwi2026puf' },
   { cite: '<strong>D. D. N. Nguyen</strong>, D. H. Duong, P. L. Nguyen, "An Effective Approach to Counter Quantum Attacks on Digital Signatures in Virtual Private Networks," <i>2025 International Conference on Advanced Technologies for Communications (ATC)</i>, pp. 1-6, 2025, doi:10.1109/ATC67618.2025.11268629.', doi: '10.1109/ATC67618.2025.11268629', bib: 'nguyen2025effective' },
+  { cite: 'V. A. Le, <strong>D. D. N. Nguyen</strong>, P. L. Nguyen, "RN-F: A Novel Approach for Mitigating Contaminated Data in Large Language Models," <i>ICML 2025 Workshop on Data in Generative Models (DIG-BUGS)</i>, 2025, doi:10.48550/arXiv.2505.13249.', doi: '10.48550/arXiv.2505.13249', preprint: 'https://arxiv.org/abs/2505.13249', bib: 'le2025rnf' },
   { cite: 'K. Sood, S. Liu, <strong>D. D. N. Nguyen</strong>, N. Kumar, B. Feng, S. Yu, "Alleviating Data Sparsity to Enhance AI Models Robustness in IoT Network Security Context," <i>IEEE Transactions on Mobile Computing</i>, 24(5):3764-3778, 2025, doi:10.1109/TMC.2025.3525463.', pdf: 'paper11.pdf', doi: '10.1109/TMC.2025.3525463', bib: 'sood2025alleviating' },
   { cite: 'S. W. Shah, <strong>D. D. N. Nguyen</strong>, R. Doss, W. Armstrong, P. Gauravaram, "Double-Signed Fragmented DNSSEC for Countering Quantum Threat," <i>arXiv</i> preprint arXiv:2411.07535.', pdf: 'paper10.pdf', doi: '10.48550/arXiv.2411.07535', preprint: 'https://arxiv.org/abs/2411.07535', bib: 'shah2024double' },
   { top: true, q1: true, cite: '<strong>D. D. N. Nguyen</strong>, K. Sood, Y. Xiang, L. Gao, L. Chi, G. Singh, S. Yu, "Design and Robust Evaluation of Next Generation Node Authentication Approach," <i>IEEE Transactions on Dependable and Secure Computing</i>, 21(6):5311-5323, 2024, doi:10.1109/TDSC.2024.3373778.', impact: '6.407', pdf: 'paper1.pdf', doi: '10.1109/TDSC.2024.3373778', bib: 'nguyen2024design' },
@@ -462,7 +445,7 @@ const publications = section({
 </div>
 <p class="profile-row"><span class="row-label">[[Academic Profiles||Hồ sơ học thuật]]</span><a href="${scholar}">Google Scholar</a><a href="${orcid}">ORCID</a><a href="${profile('scopus')}">Scopus</a><a href="/assets/bib/publications.bib" download type="application/x-bibtex">[[All BibTeX ↓||Toàn bộ BibTeX ↓]]</a></p>
 <ol class="cite-list">
-  ${PUBS.map((p, i) => `<li class="cite"><p class="cite-num">${String(i + 1).padStart(2, '0')}</p><div><p>${p.top ? '<span class="tag tag--accent">[[Top security journal||Tạp chí bảo mật hàng đầu]]</span> ' : ''}${p.q1 ? '<span class="tag tag--accent">Q1</span> ' : ''}${p.cite}${p.impact ? ` <span class="cite-if">(IF ${p.impact})</span>` : ''}</p><p class="link-row"><a class="doc-link" href="https://doi.org/${p.doi}">DOI ↗</a><a class="doc-link" href="/assets/bib/${p.bib}.bib" download type="application/x-bibtex">BibTeX ↓</a>${p.preprint ? `<a class="doc-link" href="${p.preprint}">[[Preprint||Bản preprint]] ↗</a>` : ''}${p.pdf ? `<a class="doc-link" href="/${p.pdf}">PDF ↓</a>` : ''}</p></div></li>`).join('\n  ')}
+  ${PUBS.map((p, i) => `<li class="cite"><p class="cite-num">${String(i + 1).padStart(2, '0')}</p><div><p>${p.top ? '<span class="tag tag--accent">[[Top security journal||Tạp chí bảo mật hàng đầu]]</span> ' : ''}${p.q1 ? '<span class="tag tag--accent">Q1</span> ' : ''}${p.cite}${p.impact ? ` <span class="cite-if">(IF ${p.impact})</span>` : ''}</p><p class="link-row">${p.doi ? `<a class="doc-link" href="https://doi.org/${p.doi}">DOI ↗</a>` : ''}<a class="doc-link" href="/assets/bib/${p.bib}.bib" download type="application/x-bibtex">BibTeX ↓</a>${p.preprint ? `<a class="doc-link" href="${p.preprint}">[[Preprint||Bản preprint]] ↗</a>` : ''}${p.pdf ? `<a class="doc-link" href="/${p.pdf}">PDF ↓</a>` : ''}</p></div></li>`).join('\n  ')}
 </ol>
 <div class="prose">
   <p>[[As a <strong>regular reviewer</strong> for journals including <i>IEEE TDSC, IEEE Networking Letters, IEEE Internet of Things Journal, IEEE Open Journal of the Computer Society, IET Networks</i>, and EAI TRIDENTCOM 2021, I regularly review current research in network technologies and IoT security.||Là <strong>phản biện thường xuyên</strong> cho các tạp chí gồm <i>IEEE TDSC, IEEE Networking Letters, IEEE Internet of Things Journal, IEEE Open Journal of the Computer Society, IET Networks</i> và hội nghị EAI TRIDENTCOM 2021, tôi thường xuyên phản biện các nghiên cứu mới về công nghệ mạng và bảo mật IoT.]]</p>
@@ -593,12 +576,36 @@ const mentorship = section({
 </ul>`,
 });
 
-/* --------------------------------------------------------- 11 Work together */
+const REFS = [
+  ['KS', '[[Dr.||TS.]] Keshav Sood', 'https://experts.deakin.edu.au/12600-keshav-sood', '[[Senior Lecturer · Deakin University||Giảng viên Cao cấp · ĐH Deakin]]', '+61 3 924 45519', 'keshav.sood@deakin.edu.au'],
+  ['YX', '[[Prof.||GS.]] Yong Xiang', 'https://experts.deakin.edu.au/706-yong-xiang', '[[Professor of Network Engineering · Deakin||Giáo sư Kỹ thuật Mạng · Deakin]]', '+61 3 925 17740', 'yong.xiang@deakin.edu.au'],
+  ['LP', '[[Assoc. Prof.||PGS.]] Lei Pan', 'https://experts.deakin.edu.au/28771-lei-pan', '[[Associate Professor · Deakin University||Phó Giáo sư · ĐH Deakin]]', '+61 3 925 17483', 'l.pan@deakin.edu.au'],
+  ['LE', '[[Prof.||GS.]] Laurent El Ghaoui', null, '[[Vice Provost of Research &amp; Innovation · Dean, College of Engineering &amp; Computer Science · VinUniversity||Phó Hiệu trưởng phụ trách Nghiên cứu &amp; Đổi mới · Trưởng khoa Kỹ thuật &amp; Khoa học Máy tính · VinUniversity]]', null, 'laurent.eg@vinuni.edu.vn'],
+  ['SY', '[[Prof.||GS.]] Shui Yu', null, '[[Deputy Chair, UTS Research Committee · University of Technology Sydney||Phó Chủ tịch Hội đồng Nghiên cứu UTS · Đại học Công nghệ Sydney (UTS)]]', '+61 2 9514 1837', 'Shui.Yu@uts.edu.au'],
+  ['PN', '[[Prof.||GS.]] Pham Ngoc Nam', null, '[[Vice Dean · Director, Electrical Engineering Program · College of Engineering &amp; Computer Science · VinUniversity||Phó Trưởng khoa · Giám đốc Chương trình Kỹ thuật Điện · Khoa Kỹ thuật &amp; Khoa học Máy tính · VinUniversity]]', null, 'nam.pn@vinuni.edu.vn'],
+];
+
+/* --------------------------------------------------------- 11 Work with me: interests, positions, references */
 
 const work = section({
-  id: 'work', title: '[[Working With Me||Cơ hội Hợp tác]]', tone: 'ivory',
-  lede: '[[Opportunities to work together on secure and intelligent technologies.||Cơ hội cùng hợp tác trong các công nghệ an toàn và thông minh.]]',
+  id: 'work', title: '[[Work With Me||Hợp tác cùng tôi]]', tone: 'ivory',
+  lede: '[[Research interests, open positions, collaboration and academic references.||Lĩnh vực quan tâm, vị trí tuyển dụng, hợp tác nghiên cứu và người giới thiệu.]]',
   body: `
+<div class="sub-block sub-block--first" id="areas-of-interest">
+  <h3 class="sub-heading">[[Areas of Interest||Lĩnh vực quan tâm]]</h3>
+  <p class="sub-lede">[[Seven research frontiers, one mission: securing the intelligent future.||Bảy hướng nghiên cứu, một sứ mệnh: bảo vệ tương lai thông minh.]]</p>
+  <ol class="interest-grid">
+    <li>[[Machine Learning &amp; AI in Cybersecurity||Học máy &amp; AI trong An ninh mạng]]</li>
+    <li>[[AI Applications||Các ứng dụng AI]]</li>
+    <li>[[IoT Intrusion Detection||Phát hiện xâm nhập IoT]]</li>
+    <li>[[Cryptography||Mật mã học]]</li>
+    <li>[[Next-Generation Network Security||An ninh mạng thế hệ mới]]</li>
+    <li>[[Post-Quantum Cryptography (PQC)||Mật mã hậu lượng tử (PQC)]]</li>
+    <li>[[VPN Technologies||Công nghệ VPN]]</li>
+  </ol>
+</div>
+<div class="sub-block" id="opportunities">
+  <h3 class="sub-heading">[[Open Positions||Vị trí tuyển dụng]]</h3>
 <div class="prose prose--lead">
   <p>[[We are recruiting <strong>Research Assistants, Ph.D. students, Master's students, and Postdoctoral researchers</strong> to join research projects in cybersecurity, AI and smart sensing. Current research directions:||Chúng tôi đang tuyển <strong>Trợ lý Nghiên cứu, nghiên cứu sinh Tiến sĩ, học viên Thạc sĩ và Nghiên cứu viên Sau Tiến sĩ</strong> cho các dự án nghiên cứu về an ninh mạng, AI và cảm biến thông minh. Các hướng nghiên cứu hiện tại:]]</p>
 </div>
@@ -613,6 +620,11 @@ const work = section({
 <div class="prose">
   <p>[[Applicants with a strong technical background and an interest in deep-tech research and practical impact are welcome to apply.||Chúng tôi chào đón các ứng viên có nền tảng kỹ thuật tốt, quan tâm đến nghiên cứu deep-tech và mong muốn tạo ra giá trị thực tiễn.]]</p>
 </div>
+<div class="actions">
+  <a class="btn" href="/JD_AirQC_VinUni.pdf">[[View open positions||Xem vị trí tuyển dụng]] <span aria-hidden="true">→</span></a>
+  <a class="btn btn--ghost" href="mailto:${EMAIL.academic}">[[Email me||Gửi email]]</a>
+</div>
+</div>
 <div class="sub-block">
   <h3 class="sub-heading">[[Research Collaboration||Hợp tác nghiên cứu]]</h3>
   <ul class="pill-list">
@@ -622,38 +634,21 @@ const work = section({
     <p>[[I collaborate with colleagues at VinUniversity on cybersecurity and AI, IoT, robotics and post-quantum cryptography, and with Deakin University (Australia) as co-lead on an external grant application to the Australian Department of Defence. This work builds a foundation for future grants and industry partnerships in cybersecurity, AI and post-quantum cryptography.||Tôi hợp tác với các đồng nghiệp tại VinUni về an ninh mạng và AI, IoT, robot và mật mã hậu lượng tử, đồng thời phối hợp với Đại học Deakin (Úc) trong vai trò đồng chủ trì một hồ sơ xin tài trợ gửi Bộ Quốc phòng Úc. Đây là nền tảng để tiếp tục theo đuổi các nguồn tài trợ và hợp tác doanh nghiệp trong an ninh mạng, AI và mật mã hậu lượng tử.]]</p>
   </div>
 </div>
-<div class="actions">
-  <a class="btn" href="/JD_AirQC_VinUni.pdf">[[View open positions||Xem vị trí tuyển dụng]] <span aria-hidden="true">→</span></a>
-  <a class="btn btn--ghost" href="mailto:${EMAIL.academic}">[[Email me||Gửi email]]</a>
-</div>`,
-});
-
-/* ----------------------------------------------------------- 12 References */
-
-const REFS = [
-  ['KS', '[[Dr.||TS.]] Keshav Sood', 'https://experts.deakin.edu.au/12600-keshav-sood', '[[Senior Lecturer · Deakin University||Giảng viên Cao cấp · ĐH Deakin]]', '+61 3 924 45519', 'keshav.sood@deakin.edu.au'],
-  ['YX', '[[Prof.||GS.]] Yong Xiang', 'https://experts.deakin.edu.au/706-yong-xiang', '[[Professor of Network Engineering · Deakin||Giáo sư Kỹ thuật Mạng · Deakin]]', '+61 3 925 17740', 'yong.xiang@deakin.edu.au'],
-  ['LP', '[[Assoc. Prof.||PGS.]] Lei Pan', 'https://experts.deakin.edu.au/28771-lei-pan', '[[Associate Professor · Deakin University||Phó Giáo sư · ĐH Deakin]]', '+61 3 925 17483', 'l.pan@deakin.edu.au'],
-  ['LE', '[[Prof.||GS.]] Laurent El Ghaoui', null, '[[Vice Provost of Research &amp; Innovation · Dean, College of Engineering &amp; Computer Science · VinUniversity||Phó Hiệu trưởng phụ trách Nghiên cứu &amp; Đổi mới · Trưởng khoa Kỹ thuật &amp; Khoa học Máy tính · VinUniversity]]', null, 'laurent.eg@vinuni.edu.vn'],
-  ['SY', '[[Prof.||GS.]] Shui Yu', null, '[[Deputy Chair, UTS Research Committee · University of Technology Sydney||Phó Chủ tịch Hội đồng Nghiên cứu UTS · Đại học Công nghệ Sydney (UTS)]]', '+61 2 9514 1837', 'Shui.Yu@uts.edu.au'],
-  ['PN', '[[Prof.||GS.]] Pham Ngoc Nam', null, '[[Vice Dean · Director, Electrical Engineering Program · College of Engineering &amp; Computer Science · VinUniversity||Phó Trưởng khoa · Giám đốc Chương trình Kỹ thuật Điện · Khoa Kỹ thuật &amp; Khoa học Máy tính · VinUniversity]]', null, 'nam.pn@vinuni.edu.vn'],
-];
-
-const references = section({
-  id: 'references', title: '[[References||Người giới thiệu]]',
-  lede: '[[Academic references from senior scholars and university leaders.||Thông tin người giới thiệu gồm các học giả và lãnh đạo đại học giàu kinh nghiệm.]]',
-  body: `
-<ul class="ref-grid">
+<div class="sub-block" id="references">
+  <h3 class="sub-heading">[[References||Người giới thiệu]]</h3>
+  <p class="sub-lede">[[Academic references from senior scholars and university leaders.||Thông tin người giới thiệu gồm các học giả và lãnh đạo đại học giàu kinh nghiệm.]]</p>
+  <ul class="ref-grid">
   ${REFS.map(([ini, name, url, role, phone, email]) => `<li class="ref">
     <p class="ref-initials" aria-hidden="true">${ini}</p>
     <div>
-      <h3 class="ref-name">${url ? `<a href="${url}">${name}</a>` : name}</h3>
+      <h4 class="ref-name">${url ? `<a href="${url}">${name}</a>` : name}</h4>
       <p class="ref-role">${role}</p>
       <p class="ref-contact">${phone ? `<a href="tel:${phone.replaceAll(' ', '')}">☎ ${phone}</a><br>` : ''}<a href="mailto:${email}">✉ ${email}</a></p>
     </div>
   </li>`).join('\n  ')}
-</ul>
+  </ul>
+</div>
 <p class="closing">[[Thank you for visiting my website.||Cảm ơn bạn đã ghé thăm trang cá nhân của tôi.]]</p>`,
 });
 
-export const body = (lang) => [hero(lang), biography, education, awards, service, experience, teaching, interests, publications, mentorship, work, references].join('\n');
+export const body = (lang) => [hero(lang), biography, education, awards, service, experience, teaching, publications, mentorship, work].join('\n');

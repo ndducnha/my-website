@@ -453,3 +453,9 @@ main { counter-reset: sec; }
 .svc-tags { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-3); }
 .svc-tags .tag { font-size: .75rem; padding: 2px var(--s-2); }
 @media (min-width: 640px) { .svc-feature:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+
+/* Sub-blocks inside a merged section (Work with me) */
+.sub-block--first { padding-top: 0; border-top: 0; }
+.sub-block > * + * { margin-top: var(--s-6); }
+.sub-block > .sub-heading + * { margin-top: 0; }
+.sub-lede { color: var(--ink-2); }
