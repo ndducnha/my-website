@@ -5,7 +5,6 @@
 import { PHONE, EMAIL, PROFILES } from './site.mjs';
 import { section, portrait } from '../lib/components.mjs';
 
-const VCL = 'https://vcyber.work';
 const profile = (id) => PROFILES.find((p) => p.id === id).url.replaceAll('&', '&amp;');
 
 export const NAV = [
@@ -15,8 +14,8 @@ export const NAV = [
   ['service', '[[Contributions||Đóng góp]]'],
   ['professional-experience', '[[Experience||Kinh nghiệm]]'],
   ['teaching', '[[Teaching||Giảng dạy]]'],
+  ['areas-of-interest', '[[Interests||Lĩnh vực]]'],
   ['publications', '[[Publications||Công bố]]'],
-  ['mentorship', '[[Mentorship||Hướng dẫn]]'],
   ['work', '[[Work with me||Hợp tác]]'],
 ].map(([id, label]) => ({ id, label }));
 
@@ -26,7 +25,7 @@ const PILLARS = [
     text: '[[Intrusion detection, IoT node authentication and robust AI models for next-generation networks, published in <i>IEEE TIFS</i>, <i>IEEE TDSC</i>, <i>IEEE TNSM</i> and the <i>IEEE Internet of Things Journal</i>.||Phát hiện xâm nhập, xác thực nút IoT và mô hình AI bền vững cho mạng thế hệ mới, công bố trên <i>IEEE TIFS</i>, <i>IEEE TDSC</i>, <i>IEEE TNSM</i> và <i>IEEE Internet of Things Journal</i>.]]',
     link: ['#publications', '[[Publications||Công bố]]'] },
   { title: '[[Post-Quantum Cryptography||Mật mã hậu lượng tử]]',
-    text: '[[Quantum-resistant digital signatures for VPNs and DNSSEC, and PQC research with master’s students at <a href="https://vcyber.work">VCyber Lab</a>.||Chữ ký số kháng lượng tử cho VPN và DNSSEC, cùng các nghiên cứu PQC với học viên cao học tại <a href="https://vcyber.work">VCyber Lab</a>.]]',
+    text: '[[Quantum-resistant digital signatures for VPNs and DNSSEC, and PQC research with master’s students at VinUniversity.||Chữ ký số kháng lượng tử cho VPN và DNSSEC, cùng các nghiên cứu PQC với học viên cao học tại VinUniversity.]]',
     link: ['#publications', '[[Publications||Công bố]]'] },
   { title: '[[Electronic Labels, Traceability &amp; GS1||Nhãn điện tử, Truy xuất nguồn gốc &amp; GS1]]',
     text: '[[National infrastructure for GS1 barcodes, traceability, electronic labels and digital product passports at NCBT, and member of the national standards subcommittee TCVN/JTC1/SC 31 Automatic Data Capture.||Hạ tầng quốc gia về mã số mã vạch GS1, truy xuất nguồn gốc, nhãn điện tử và hộ chiếu số sản phẩm tại NCBT; thành viên Tiểu ban kỹ thuật tiêu chuẩn quốc gia TCVN/JTC1/SC 31 Thu thập dữ liệu tự động.]]',
@@ -44,10 +43,17 @@ const hero = (lang) => `
 <section class="hero" id="hero" aria-labelledby="hero-h">
   <div class="container hero-grid">
     <div class="hero-text">
+      <a class="hero-news" href="#cylab">
+        <span class="tag tag--accent">[[New · 01/2027||Mới · 01/2027]]</span>
+        <span class="hero-news-title">[[Launching <strong>VinSOC CyLab</strong>, the Cybersecurity Testing Laboratory||Ra mắt <strong>VinSOC CyLab</strong> – Phòng thí nghiệm Kiểm thử An ninh mạng]]</span>
+        <span class="hero-news-meta">[[Co-Director · VinSOC × VinUni, within V-RIC · 7th floor, Research Complex, VinUniversity, Gia Lam, Hanoi||Đồng Giám đốc · VinSOC × VinUni, trong V-RIC · Tầng 7, Tòa nhà Research Complex, VinUniversity, Gia Lâm, Hà Nội]]</span>
+        <span class="hero-news-arrow" aria-hidden="true">→</span>
+      </a>
       <h1 class="hero-name" id="hero-h">[[Dr.||TS.]] Nguyễn Đình<br><em>Đức Nhã</em></h1>
       <p class="hero-position">Tony · [[Ph.D. in Cybersecurity||Tiến sĩ An ninh mạng]]</p>
       <ul class="hero-roles">
         <li><strong>[[Assistant Professor, Computer Science (Cybersecurity, AI)||Giảng viên ngành Khoa học Máy tính (An ninh mạng, AI)]]</strong> · VinUniversity</li>
+        <li><strong>[[Co-Director||Đồng Giám đốc]]</strong> · VinSOC CyLab</li>
         <li><strong>[[Head of the Southern Regional Representative Office &amp; Head of Innovation||Trưởng Văn phòng Đại diện khu vực phía Nam, kiêm Lãnh đạo Đổi mới Sáng tạo]]</strong> · [[National Center for Barcode and Traceability (NCBT)||Trung tâm Mã số Mã vạch Truy xuất Nguồn gốc Quốc gia (NCBT)]]</li>
         <li><strong>[[Editorial Board Member||Thành viên Hội đồng Biên tập]]</strong> · <i>Wireless Networks</i> (Springer Nature)</li>
         <li><strong>[[President, Scientific Council||Chủ tịch Hội đồng Khoa học]]</strong> · [[Institute of Digital Transformation Research &amp; Application (IDT) under VUSTA||Viện Nghiên cứu Ứng dụng và Chuyển đổi số (IDT) thuộc VUSTA]]</li>
@@ -84,6 +90,8 @@ const hero = (lang) => `
 /* ------------------------------------------------------------- 01 Biography */
 
 const ACADEMIC_ROLES = [
+  ['[[Co-Director · VinSOC CyLab||Đồng Giám đốc · VinSOC CyLab]]',
+    '[[<strong>Co-Director</strong> of <strong>VinSOC CyLab, the Cybersecurity Testing Laboratory</strong> (established January 2027), a joint initiative of VinSOC and VinUniversity within the Vingroup Research &amp; Innovation Complex (V-RIC). CyLab researches, develops and tests the security of IoT devices, hardware, firmware, IT/OT/ICS infrastructure and AI, and works in digital forensics. It aims to master core technologies, transfer practical solutions, build intellectual property and grow into a strategic technology R&amp;D organisation. <em>Location:</em> 7th floor, Research Complex, VinUniversity, Gia Lam, Hanoi.||<strong>Đồng Giám đốc</strong> <strong>VinSOC CyLab – Phòng thí nghiệm Kiểm thử An ninh mạng</strong> (thành lập tháng 01/2027), sáng kiến hợp tác giữa VinSOC và VinUni trong khuôn khổ Tổ hợp Nghiên cứu và Đổi mới sáng tạo Vingroup (V-RIC), tập trung nghiên cứu, phát triển và kiểm thử an ninh thiết bị IoT, phần cứng, firmware, hạ tầng IT/OT/ICS, AI và điều tra số. CyLab hướng tới làm chủ công nghệ lõi, chuyển giao giải pháp thực tiễn, phát triển tài sản trí tuệ và từng bước trở thành tổ chức nghiên cứu và phát triển công nghệ chiến lược. <em>Địa chỉ:</em> Tầng 7, Tòa nhà Research Complex, VinUniversity, Gia Lâm, Hà Nội.]]', 'cylab'],
   ['[[Principal Investigator · VinUni CEI Grant||Chủ nhiệm đề tài · Tài trợ VinUni CEI]]',
     '[[<strong>Principal Investigator</strong> of a <strong>USD 250,000</strong> research grant from the VinUniversity Center for Environmental Intelligence (2026–2028) on a smart, low-cost air-quality monitoring system for Ha Noi.||<strong>Chủ nhiệm đề tài</strong> được <strong>Trung tâm Trí tuệ Môi trường VinUni (CEI)</strong> tài trợ <strong>250.000 USD</strong> (2026–2028) về hệ thống giám sát chất lượng không khí thông minh, chi phí thấp cho Hà Nội.]]'],
   ['[[Editorial Board · Wireless Networks||Hội đồng Biên tập · Wireless Networks]]',
@@ -116,18 +124,18 @@ const INDUSTRY_ROLES = [
 ];
 
 const roleList = (roles) => `<ul class="role-list">
-    ${roles.map(([kind, text]) => `<li class="role"><p class="role-kind">${kind}</p><p>${text}</p></li>`).join('\n    ')}
+    ${roles.map(([kind, text, id]) => `<li class="role"${id ? ` id="${id}"` : ''}><p class="role-kind">${kind}</p><p>${text}</p></li>`).join('\n    ')}
   </ul>`;
 
 const biography = section({
   id: 'biography', title: '[[Biography||Tiểu sử]]',
-  lede: '[[Three pillars: AI for cybersecurity, post-quantum cryptography, and electronic labels &amp; traceability.||Ba trụ cột: AI cho an ninh mạng, mật mã hậu lượng tử, và nhãn điện tử &amp; truy xuất nguồn gốc.]]',
+  lede: '[[AI for cybersecurity, post-quantum cryptography, and electronic labels &amp; traceability.||AI cho an ninh mạng, mật mã hậu lượng tử, nhãn điện tử &amp; truy xuất nguồn gốc.]]',
   body: `
-<ol class="pillars" aria-label="[[Three pillars||Ba trụ cột]]">
+<ol class="pillars" aria-label="[[Research pillars||Các trụ cột nghiên cứu]]">
   ${PILLARS.map((p, i) => `<li class="pillar"><p class="pillar-num">0${i + 1}</p><h3 class="pillar-title">${p.title}</h3><p>${p.text}</p><p class="link-row"><a class="doc-link" href="${p.link[0]}">${p.link[1]} →</a></p></li>`).join('\n  ')}
 </ol>
 <div class="prose prose--lead">
-  <p>[[I am an <strong>Assistant Professor of Computer Science (Cybersecurity)</strong> at <strong>VinUniversity</strong> and <strong>Head of the Southern Regional Representative Office</strong>, concurrently <strong>Head of Innovation</strong>, at the <strong>National Center for Barcode and Traceability (NCBT)</strong>. I am also the <strong>Founder of <a href="${VCL}">VCyber Lab</a></strong> at VinUniversity, the <strong>Cybersecurity &amp; AI Applications Research Lab</strong>. I received my <strong>PhD</strong> and completed my <strong>postdoctoral research</strong> at <strong>Deakin University</strong> (Australia), and hold a <strong>Master's degree</strong> from the <strong>Queensland University of Technology (QUT)</strong>.||Tôi là <strong>Giảng viên ngành Khoa học Máy tính (An ninh mạng)</strong> tại <strong>VinUniversity</strong>, đồng thời là <strong>Trưởng Văn phòng Đại diện khu vực phía Nam</strong>, kiêm <strong>Lãnh đạo bộ phận Đổi mới Sáng tạo</strong> tại <strong>Trung tâm Mã số Mã vạch Truy xuất Nguồn gốc Quốc gia (NCBT)</strong>. Tôi cũng là người <strong>sáng lập <a href="${VCL}">VCyber Lab</a></strong> tại VinUniversity, <strong>Phòng nghiên cứu Ứng dụng An ninh mạng và AI</strong>. Tôi nhận bằng <strong>Tiến sĩ</strong> và hoàn thành <strong>nghiên cứu sau tiến sĩ</strong> tại <strong>Đại học Deakin</strong> (Úc), cùng bằng <strong>Thạc sĩ</strong> tại <strong>Đại học Công nghệ Queensland (QUT)</strong>.]]</p>
+  <p>[[I am an <strong>Assistant Professor of Computer Science (Cybersecurity)</strong> at <strong>VinUniversity</strong> and <strong>Head of the Southern Regional Representative Office</strong>, concurrently <strong>Head of Innovation</strong>, at the <strong>National Center for Barcode and Traceability (NCBT)</strong>. I am also <strong>Co-Director</strong> of <strong>VinSOC CyLab</strong> (Cybersecurity Testing Laboratory), a joint initiative of VinSOC and VinUniversity within the Vingroup Research &amp; Innovation Complex (V-RIC), established in January 2027. I received my <strong>PhD</strong> and completed my <strong>postdoctoral research</strong> at <strong>Deakin University</strong> (Australia), and hold a <strong>Master's degree</strong> from the <strong>Queensland University of Technology (QUT)</strong>.||Tôi là <strong>Giảng viên ngành Khoa học Máy tính (An ninh mạng)</strong> tại <strong>VinUniversity</strong>, đồng thời là <strong>Trưởng Văn phòng Đại diện khu vực phía Nam</strong>, kiêm <strong>Lãnh đạo bộ phận Đổi mới Sáng tạo</strong> tại <strong>Trung tâm Mã số Mã vạch Truy xuất Nguồn gốc Quốc gia (NCBT)</strong>. Tôi cũng là <strong>Đồng Giám đốc</strong> <strong>VinSOC CyLab</strong> (Phòng thí nghiệm Kiểm thử An ninh mạng), sáng kiến hợp tác giữa VinSOC và VinUni trong khuôn khổ Tổ hợp Nghiên cứu và Đổi mới sáng tạo Vingroup (V-RIC), thành lập tháng 01/2027. Tôi nhận bằng <strong>Tiến sĩ</strong> và hoàn thành <strong>nghiên cứu sau tiến sĩ</strong> tại <strong>Đại học Deakin</strong> (Úc), cùng bằng <strong>Thạc sĩ</strong> tại <strong>Đại học Công nghệ Queensland (QUT)</strong>.]]</p>
   <p>[[My research centers on <strong>Post-Quantum Cryptography (PQC)</strong>, <strong>AI for Cybersecurity</strong>, <strong>IoT Security</strong> and <strong>Robotics Security</strong>. I have published across leading <strong>Q1 journals</strong> such as <strong>IEEE TDSC</strong> and <strong>IEEE TIFS</strong>, together with a range of international publications, research projects, awards and industry collaborations.||Các hướng nghiên cứu chính của tôi gồm <strong>Mật mã Hậu lượng tử (PQC)</strong>, <strong>AI cho An ninh mạng</strong>, <strong>Bảo mật IoT</strong> và <strong>Bảo mật Robot</strong>. Tôi đã công bố trên các <strong>tạp chí Q1</strong> hàng đầu như <strong>IEEE TDSC</strong> và <strong>IEEE TIFS</strong>, bên cạnh nhiều công bố quốc tế, dự án nghiên cứu, giải thưởng và hoạt động hợp tác với doanh nghiệp.]]</p>
   <p>[[Beyond my academic work, I also work across <strong>government, academia and industry</strong>, particularly in <strong>cybersecurity, digital transformation and national digital infrastructure</strong>. My work includes supporting regulators and enterprises in implementing Vietnamese technical standards such as <strong>QCVN 11 (QCVN 135)</strong>, <strong>QCVN 06</strong>, <strong>QCVN 134</strong> and <strong>QCVN 14</strong>, providing technical consulting for <strong>regulatory bodies, testing laboratories and camera manufacturers</strong> in meeting the required technical criteria.||Bên cạnh công việc học thuật, tôi còn tham gia các hoạt động kết nối <strong>khu vực công, học thuật và doanh nghiệp</strong>, đặc biệt trong <strong>an ninh mạng, chuyển đổi số và hạ tầng số quốc gia</strong>. Công việc của tôi bao gồm hỗ trợ cơ quan quản lý và doanh nghiệp triển khai các Quy chuẩn Việt Nam như <strong>QCVN 11 (QCVN 135)</strong>, <strong>QCVN 06</strong>, <strong>QCVN 134</strong> và <strong>QCVN 14</strong>, trong đó có tư vấn kỹ thuật cho <strong>cơ quan quản lý, phòng thử nghiệm và doanh nghiệp camera</strong> nhằm đáp ứng các tiêu chí kỹ thuật bắt buộc.]]</p>
 </div>
@@ -413,7 +421,40 @@ ${course({
 </ol>`,
 });
 
-/* ---------------------------------------------------------- 07 Publications */
+/* ---------------------------------------------------------- 07 Interests */
+
+const interests = section({
+  id: 'areas-of-interest', title: '[[Areas of Interest||Lĩnh vực quan tâm]]',
+  lede: '[[Research frontiers in service of a secure, intelligent future.||Những hướng nghiên cứu vì một tương lai thông minh và an toàn.]]',
+  body: `
+<ol class="interest-grid">
+  <li>[[Machine Learning &amp; AI in Cybersecurity||Học máy &amp; AI trong An ninh mạng]]</li>
+  <li>[[AI Applications||Các ứng dụng AI]]</li>
+  <li>[[IoT Intrusion Detection||Phát hiện xâm nhập IoT]]</li>
+  <li>[[Cryptography||Mật mã học]]</li>
+  <li>[[Next-Generation Network Security||An ninh mạng thế hệ mới]]</li>
+  <li>[[Post-Quantum Cryptography (PQC)||Mật mã hậu lượng tử (PQC)]]</li>
+  <li>[[VPN Technologies||Công nghệ VPN]]</li>
+</ol>
+<div class="sub-block" id="personal-interests">
+  <h3 class="sub-heading">[[Personal Interests||Sở thích cá nhân]]</h3>
+  <div class="prose prose--lead">
+    <p>[[Beyond my professional field, I have a passion for studying Eastern metaphysics, especially <strong>Tử Vi</strong> (Purple Star Astrology), <strong>Feng Shui</strong>, the <strong>Three Arts</strong> (Thái Ất, Qimen Dunjia and Da Liu Ren) and the <strong>I Ching</strong>.||Ngoài lĩnh vực chuyên môn, tôi còn có niềm đam mê nghiên cứu huyền học phương Đông, đặc biệt là <strong>Tử Vi</strong>, <strong>Phong Thủy</strong>, <strong>Tam Thức</strong> (Thái Ất, Kỳ Môn Độn Giáp, Lục Nhâm) và <strong>Kinh Dịch</strong>.]]</p>
+  </div>
+  <article class="essay">
+    <h4 class="essay-title">[[Eastern metaphysics through a scientific lens||Huyền học phương Đông dưới góc nhìn khoa học]]</h4>
+    <div class="prose">
+      <p>[[I came to Eastern metaphysics out of a very natural curiosity. What did the ancients rely on to make predictions about how all things move and change, and in particular about a person’s circumstances, turning points and future?||Tôi đến với huyền học phương Đông từ một sự tò mò rất tự nhiên. Người xưa đã dựa vào đâu để có thể đưa ra những dự đoán về sự vận động của vạn vật, đặc biệt là hoàn cảnh, những biến chuyển và tương lai của một con người?]]</p>
+      <p>[[After many years of studying the I Ching, Tử Vi, Feng Shui and the Three Arts (Thái Ất, Qimen Dunjia and Da Liu Ren), I have come to see the foundational principles behind the thinking of the ancients.||Sau nhiều năm tìm hiểu và nghiên cứu Kinh Dịch, Tử Vi, Phong Thủy và Tam Thức (Thái Ất, Kỳ Môn Độn Giáp, Lục Nhâm), tôi dần nhận ra những nguyên lý nền tảng trong tư duy của cổ nhân.]]</p>
+      <p>[[At the heart of it is <strong>the cyclical nature of the natural world</strong>. The ancients saw people, animals, plants and their environment as one closely connected whole. By observing how natural phenomena change and recur across generations, they sought to identify repeating patterns and, from them, to reason about what might happen in the future.||Cốt lõi là <strong>tính chu kỳ của tự nhiên</strong>. Cổ nhân nhìn nhận con người, động thực vật và môi trường sống trong một chỉnh thể có mối liên hệ mật thiết với nhau. Bằng việc quan sát sự biến đổi và tuần hoàn của các hiện tượng tự nhiên qua nhiều thế hệ, họ tìm cách nhận diện những quy luật lặp lại, từ đó suy luận về những diễn biến có thể xảy ra trong tương lai.]]</p>
+      <p>[[Alongside it, the ancients took <strong>astronomical cycles as their frame of reference</strong>. From the alternation of day and night, the waxing and waning of the moon and the Earth’s yearly orbit around the Sun to the nearly twelve-year cycle of Jupiter, the ancients built elaborate systems of time reckoning, mathematical models and methodologies. On that basis they sought to relate human life to the cyclical motion of nature, in order to forecast, choose the right moment and adjust their way of living in harmony with it.||Song hành với đó, cổ nhân lấy <strong>các chu kỳ thiên văn làm hệ quy chiếu</strong>. Từ sự luân phiên của ngày và đêm, chu kỳ trăng tròn và trăng khuyết, vòng chuyển động của Trái Đất quanh Mặt Trời trong một năm, cho đến chu kỳ gần 12 năm của Sao Mộc, cổ nhân đã xây dựng những hệ thống quy đổi thời gian, những mô thức toán học và phương pháp luận hết sức công phu. Trên cơ sở đó, họ tìm cách thiết lập mối liên hệ giữa đời sống con người với sự vận động tuần hoàn của tự nhiên, phục vụ việc dự đoán, lựa chọn thời điểm và điều chỉnh cách sống sao cho thuận ứng với tự nhiên.]]</p>
+      <p>[[What fascinates me most is the possibility of approaching these thousand-year-old bodies of knowledge with the tools of modern science, from mathematics, probability and statistics to data science and artificial intelligence. I continue this journey with a scientist’s curiosity, caution towards what has not been verified, and respect for the wisdom of those who came before. It is a purely academic passion, not connected with fortune-telling or superstition.||Điều khiến tôi đặc biệt hứng thú là khả năng tiếp cận những hệ thống tri thức hàng nghìn năm tuổi ấy bằng các công cụ của khoa học hiện đại, từ toán học, xác suất thống kê đến khoa học dữ liệu và trí tuệ nhân tạo. Tôi vẫn đang tiếp tục hành trình này với sự tò mò của một nhà khoa học, sự thận trọng trước những điều chưa được kiểm chứng và lòng trân trọng đối với trí tuệ của tiền nhân. Đây là một niềm đam mê thuần túy học thuật, không gắn với hoạt động bói toán hay mê tín dị đoan.]]</p>
+    </div>
+  </article>
+</div>`,
+});
+
+/* ---------------------------------------------------------- 08 Publications */
 
 const PUBS = [
   { cite: 'G. Singh, R. Pachamuthu, K. Sood, <strong>D. D. N. Nguyen</strong>, "FedProtoGuard: Communication-Efficient Federated Prototype Learning for Open-World Intrusion Detection Systems," <i>SSRN</i> preprint, 2026, doi:10.2139/ssrn.6865313.', doi: '10.2139/ssrn.6865313', bib: 'singh2026fedprotoguard' },
@@ -559,23 +600,6 @@ const service = section({
 <p class="note svc-note">[[Council and assessment roles are task-based appointments made by decision, not standing positions.||Các vai trò hội đồng và đoàn đánh giá là nhiệm vụ theo quyết định, không phải chức vụ thường trực.]]</p>` : ''),
 });
 
-/* ----------------------------------------------------------- 09 Mentorship */
-
-const mentorship = section({
-  id: 'mentorship', title: '[[Mentorship||Hướng dẫn Sinh viên]]',
-  lede: '[[Supporting the development of the next generation of researchers through practical research experience.||Hỗ trợ thế hệ nhà nghiên cứu tiếp theo phát triển thông qua trải nghiệm nghiên cứu thực tế.]]',
-  body: `
-<div class="prose prose--lead">
-  <p>[[Mentoring higher-degree research students is an important part of my academic work. I currently mentor students at <a href="${VCL}">VCyber Lab</a> and VinUniversity.||Hướng dẫn học viên và nghiên cứu sinh là một phần quan trọng trong công việc học thuật của tôi. Hiện tôi đang hướng dẫn sinh viên tại <a href="${VCL}">VCyber Lab</a> và VinUniversity.]]</p>
-</div>
-<ul class="rows rows--prose">
-  <li>[[At <strong>VinUniversity</strong> I currently supervise <strong>two master's students</strong>, Lê Trung Kiên and Trần Hưng Đạt, and have worked with current and former <strong>research assistants</strong>: Nguyễn Thị Ánh Tuyết, Nguyễn Tử Khánh Duy, Nguyễn Đình Sơn, Dương Đăng Hưng, Đặng Nhật Duy and Lê Vũ Anh.||Tại <strong>VinUniversity</strong>, tôi đang hướng dẫn <strong>hai học viên cao học</strong> là Lê Trung Kiên và Trần Hưng Đạt, cùng các <strong>trợ lý nghiên cứu đã và đang</strong> làm việc với tôi: Nguyễn Thị Ánh Tuyết, Nguyễn Tử Khánh Duy, Nguyễn Đình Sơn, Dương Đăng Hưng, Đặng Nhật Duy và Lê Vũ Anh.]]</li>
-  <li>[[At <a href="${VCL}">VCyber Lab</a> I have mentored <strong><a href="https://www.vcyber.work/people">two master's graduates, two current master's students, and four bachelor's students</a></strong> through research in <em>PQC, AI-driven cybersecurity, and IoT &amp; robotic security</em>, helping them refine research questions, work through academic challenges, and turn technical skills into collaborative research outputs.||Tại <a href="${VCL}">VCyber Lab</a>, tôi đã hướng dẫn <strong><a href="https://www.vcyber.work/people">hai thạc sĩ đã tốt nghiệp, hai học viên cao học hiện tại và bốn sinh viên đại học</a></strong> qua các nghiên cứu về <em>PQC, an ninh mạng ứng dụng AI, và bảo mật IoT và robot</em>: hỗ trợ các bạn hoàn thiện câu hỏi nghiên cứu, xử lý những thách thức học thuật và chuyển năng lực kỹ thuật thành các kết quả nghiên cứu chung.]]</li>
-  <li>[[At Deakin University I guided a new student (Mr. Gurpreet Singh) under <a href="https://experts.deakin.edu.au/12600-keshav-sood">Dr. Keshav Sood</a>. Through weekly meetings, we refined his research questions and produced a <a href="https://ieeexplore.ieee.org/document/10492991">joint publication</a>, providing practical experience in supervising HDR candidates.||Tại Đại học Deakin, tôi hướng dẫn một nghiên cứu sinh mới (anh Gurpreet Singh) dưới sự hướng dẫn chính của <a href="https://experts.deakin.edu.au/12600-keshav-sood">TS. Keshav Sood</a>. Qua các buổi họp hằng tuần, chúng tôi cùng hoàn thiện câu hỏi nghiên cứu và có một <a href="https://ieeexplore.ieee.org/document/10492991">công bố chung</a>, qua đó tích lũy thêm kinh nghiệm thực tế trong hướng dẫn nghiên cứu sinh HDR.]]</li>
-  <li>[[During my postdoctoral period, I supported a master's student, Mr. Michael, under the supervision of Dr. Sood, including the writing and revision of a book chapter preliminarily accepted for publication by <em>Elsevier (Scopus)</em>.||Trong thời gian sau tiến sĩ, tôi hỗ trợ học viên cao học Michael dưới sự hướng dẫn chính của TS. Sood, bao gồm việc viết và biên tập một chương sách đã được chấp nhận sơ bộ để xuất bản bởi <em>Elsevier (Scopus)</em>.]]</li>
-</ul>`,
-});
-
 const REFS = [
   ['KS', '[[Dr.||TS.]] Keshav Sood', 'https://experts.deakin.edu.au/12600-keshav-sood', '[[Senior Lecturer · Deakin University||Giảng viên Cao cấp · ĐH Deakin]]', '+61 3 924 45519', 'keshav.sood@deakin.edu.au'],
   ['YX', '[[Prof.||GS.]] Yong Xiang', 'https://experts.deakin.edu.au/706-yong-xiang', '[[Professor of Network Engineering · Deakin||Giáo sư Kỹ thuật Mạng · Deakin]]', '+61 3 925 17740', 'yong.xiang@deakin.edu.au'],
@@ -585,24 +609,23 @@ const REFS = [
   ['PN', '[[Prof.||GS.]] Pham Ngoc Nam', null, '[[Vice Dean · Director, Electrical Engineering Program · College of Engineering &amp; Computer Science · VinUniversity||Phó Trưởng khoa · Giám đốc Chương trình Kỹ thuật Điện · Khoa Kỹ thuật &amp; Khoa học Máy tính · VinUniversity]]', null, 'nam.pn@vinuni.edu.vn'],
 ];
 
-/* --------------------------------------------------------- 11 Work with me: interests, positions, references */
+/* --------------------------------------------------------- 10 Work with me: mentorship, positions, references */
 
 const work = section({
-  id: 'work', title: '[[Work With Me||Hợp tác cùng tôi]]', tone: 'ivory',
-  lede: '[[Research interests, open positions, collaboration and academic references.||Lĩnh vực quan tâm, vị trí tuyển dụng, hợp tác nghiên cứu và người giới thiệu.]]',
+  id: 'work', title: '[[Work With Me||Hợp tác cùng tôi]]',
+  lede: '[[Mentorship, open positions, research collaboration and academic references.||Hướng dẫn sinh viên, vị trí tuyển dụng, hợp tác nghiên cứu và người giới thiệu.]]',
   body: `
-<div class="sub-block sub-block--first" id="areas-of-interest">
-  <h3 class="sub-heading">[[Areas of Interest||Lĩnh vực quan tâm]]</h3>
-  <p class="sub-lede">[[Seven research frontiers, one mission: securing the intelligent future.||Bảy hướng nghiên cứu, một sứ mệnh: bảo vệ tương lai thông minh.]]</p>
-  <ol class="interest-grid">
-    <li>[[Machine Learning &amp; AI in Cybersecurity||Học máy &amp; AI trong An ninh mạng]]</li>
-    <li>[[AI Applications||Các ứng dụng AI]]</li>
-    <li>[[IoT Intrusion Detection||Phát hiện xâm nhập IoT]]</li>
-    <li>[[Cryptography||Mật mã học]]</li>
-    <li>[[Next-Generation Network Security||An ninh mạng thế hệ mới]]</li>
-    <li>[[Post-Quantum Cryptography (PQC)||Mật mã hậu lượng tử (PQC)]]</li>
-    <li>[[VPN Technologies||Công nghệ VPN]]</li>
-  </ol>
+<div class="sub-block sub-block--first" id="mentorship">
+  <h3 class="sub-heading">[[Mentorship||Hướng dẫn Sinh viên]]</h3>
+  <div class="prose prose--lead">
+    <p>[[Mentoring higher-degree research students is an important part of my academic work. I currently mentor students at VinUniversity and VinSOC CyLab.||Hướng dẫn học viên và nghiên cứu sinh là một phần quan trọng trong công việc học thuật của tôi. Hiện tôi đang hướng dẫn sinh viên tại VinUniversity và VinSOC CyLab.]]</p>
+  </div>
+  <ul class="rows rows--prose">
+    <li>[[At <strong>VinUniversity</strong> I currently supervise <strong>two master's students</strong>, Lê Trung Kiên and Trần Hưng Đạt, and have worked with current and former <strong>research assistants</strong>: Nguyễn Thị Ánh Tuyết, Nguyễn Tử Khánh Duy, Nguyễn Đình Sơn, Dương Đăng Hưng, Đặng Nhật Duy and Lê Vũ Anh.||Tại <strong>VinUniversity</strong>, tôi đang hướng dẫn <strong>hai học viên cao học</strong> là Lê Trung Kiên và Trần Hưng Đạt, cùng các <strong>trợ lý nghiên cứu đã và đang</strong> làm việc với tôi: Nguyễn Thị Ánh Tuyết, Nguyễn Tử Khánh Duy, Nguyễn Đình Sơn, Dương Đăng Hưng, Đặng Nhật Duy và Lê Vũ Anh.]]</li>
+    <li>[[Previously, at VCyber Lab, I mentored <strong>two master's graduates, two master's students and four bachelor's students</strong> through research in <em>PQC, AI-driven cybersecurity, and IoT &amp; robotic security</em>, helping them refine research questions, work through academic challenges, and turn technical skills into collaborative research outputs.||Trước đây, tại VCyber Lab, tôi đã hướng dẫn <strong>hai thạc sĩ đã tốt nghiệp, hai học viên cao học và bốn sinh viên đại học</strong> qua các nghiên cứu về <em>PQC, an ninh mạng ứng dụng AI, và bảo mật IoT và robot</em>: hỗ trợ các bạn hoàn thiện câu hỏi nghiên cứu, xử lý những thách thức học thuật và chuyển năng lực kỹ thuật thành các kết quả nghiên cứu chung.]]</li>
+    <li>[[At Deakin University I guided a new student (Mr. Gurpreet Singh) under <a href="https://experts.deakin.edu.au/12600-keshav-sood">Dr. Keshav Sood</a>. Through weekly meetings, we refined his research questions and produced a <a href="https://ieeexplore.ieee.org/document/10492991">joint publication</a>, providing practical experience in supervising HDR candidates.||Tại Đại học Deakin, tôi hướng dẫn một nghiên cứu sinh mới (anh Gurpreet Singh) dưới sự hướng dẫn chính của <a href="https://experts.deakin.edu.au/12600-keshav-sood">TS. Keshav Sood</a>. Qua các buổi họp hằng tuần, chúng tôi cùng hoàn thiện câu hỏi nghiên cứu và có một <a href="https://ieeexplore.ieee.org/document/10492991">công bố chung</a>, qua đó tích lũy thêm kinh nghiệm thực tế trong hướng dẫn nghiên cứu sinh HDR.]]</li>
+    <li>[[During my postdoctoral period, I supported a master's student, Mr. Michael, under the supervision of Dr. Sood, including the writing and revision of a book chapter preliminarily accepted for publication by <em>Elsevier (Scopus)</em>.||Trong thời gian sau tiến sĩ, tôi hỗ trợ học viên cao học Michael dưới sự hướng dẫn chính của TS. Sood, bao gồm việc viết và biên tập một chương sách đã được chấp nhận sơ bộ để xuất bản bởi <em>Elsevier (Scopus)</em>.]]</li>
+  </ul>
 </div>
 <div class="sub-block" id="opportunities">
   <h3 class="sub-heading">[[Open Positions||Vị trí tuyển dụng]]</h3>
@@ -628,9 +651,10 @@ const work = section({
 <div class="sub-block">
   <h3 class="sub-heading">[[Research Collaboration||Hợp tác nghiên cứu]]</h3>
   <ul class="pill-list">
-    <li>[[Cybersecurity &amp; AI||An ninh mạng &amp; AI]]</li><li>IoT</li><li>[[Robotics||Robot]]</li><li>[[Post-Quantum Cryptography||Mật mã hậu lượng tử]]</li><li>[[External Grant · Dept. of Defence||Tài trợ bên ngoài · Bộ Quốc phòng Úc]]</li>
+    <li>VinSOC CyLab</li><li>[[Cybersecurity &amp; AI||An ninh mạng &amp; AI]]</li><li>IoT</li><li>[[Robotics||Robot]]</li><li>[[Post-Quantum Cryptography||Mật mã hậu lượng tử]]</li><li>[[External Grant · Dept. of Defence||Tài trợ bên ngoài · Bộ Quốc phòng Úc]]</li>
   </ul>
   <div class="prose">
+    <p>[[At <strong>VinSOC CyLab</strong>, which I co-direct, we work with industry on security testing of IoT devices, hardware, firmware, IT/OT/ICS infrastructure and AI, and on digital forensics.||Tại <strong>VinSOC CyLab</strong>, nơi tôi là Đồng Giám đốc, chúng tôi hợp tác với doanh nghiệp trong kiểm thử an ninh thiết bị IoT, phần cứng, firmware, hạ tầng IT/OT/ICS, AI và điều tra số.]]</p>
     <p>[[I collaborate with colleagues at VinUniversity on cybersecurity and AI, IoT, robotics and post-quantum cryptography, and with Deakin University (Australia) as co-lead on an external grant application to the Australian Department of Defence. This work builds a foundation for future grants and industry partnerships in cybersecurity, AI and post-quantum cryptography.||Tôi hợp tác với các đồng nghiệp tại VinUni về an ninh mạng và AI, IoT, robot và mật mã hậu lượng tử, đồng thời phối hợp với Đại học Deakin (Úc) trong vai trò đồng chủ trì một hồ sơ xin tài trợ gửi Bộ Quốc phòng Úc. Đây là nền tảng để tiếp tục theo đuổi các nguồn tài trợ và hợp tác doanh nghiệp trong an ninh mạng, AI và mật mã hậu lượng tử.]]</p>
   </div>
 </div>
@@ -651,4 +675,4 @@ const work = section({
 <p class="closing">[[Thank you for visiting my website.||Cảm ơn bạn đã ghé thăm trang cá nhân của tôi.]]</p>`,
 });
 
-export const body = (lang) => [hero(lang), biography, education, awards, service, experience, teaching, publications, mentorship, work].join('\n');
+export const body = (lang) => [hero(lang), biography, education, awards, service, experience, teaching, interests, publications, work].join('\n');
