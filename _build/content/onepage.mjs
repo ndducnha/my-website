@@ -320,7 +320,7 @@ ${job({
           <li>Intrusion Detection Architecture in 5G Networks (<a href="/paper5.pdf">IEEE TNSM</a>).</li>
         </ul>
         <p class="sub-title">[[Teaching||Giảng dạy]]</p>
-        <p>[[At Deakin University: Cyber Security Management (2023) · Cyber Security Analytics (2022-2023) · Advanced Network Security (2022).||Tại Đại học Deakin: Quản lý An ninh mạng (2023) · Phân tích An ninh mạng (2022-2023) · An ninh mạng nâng cao (2022).]]</p>`,
+        <p>[[At Deakin University: Cyber Security Management (2023) · Cyber Security Analytics (2022-2023) · Advanced Network Security (2022).||Tại Đại học Deakin: Quản lý An ninh mạng (2023) · Phân tích An ninh mạng (2022-2023) · Bảo mật mạng nâng cao (2022).]]</p>`,
   skillList: '[[Python · MATLAB · OSM MANO (5G) · ML (supervised/unsupervised/deep) · AWS/GCP/OpenStack||Python · MATLAB · OSM MANO (5G) · Học máy (có giám sát/không giám sát/học sâu) · AWS/GCP/OpenStack]]',
 })}
 ${job({
@@ -368,12 +368,25 @@ const teaching = section({
   body: `
 <ol class="course-list">
 ${course({
+  code: 'COMP5350', name: '[[Advanced Cybersecurity||An ninh mạng nâng cao]]', meta: 'VinUniversity · 2026',
+  text: '[[A graduate course on the current state of the art in attacking and defending computing systems. Building on undergraduate security foundations, it covers modern exploitation and mitigation techniques, program analysis and fuzzing, reverse engineering and malware analysis, operating-system, cloud and network defence, software supply-chain security, the security of machine-learning and LLM-based systems, IoT/cyber-physical and hardware security, privacy-enhancing technologies, and security governance and law. Students read and critique recent papers from top security venues, carry out hands-on labs in an isolated environment, and complete a team research project that produces an original technical contribution and a conference-style paper.||Học phần sau đại học về những tiến bộ mới nhất trong tấn công và phòng thủ hệ thống máy tính. Trên nền tảng kiến thức bảo mật bậc đại học, học phần bao quát các kỹ thuật khai thác và giảm thiểu hiện đại, phân tích chương trình và fuzzing, dịch ngược và phân tích mã độc, phòng thủ hệ điều hành, điện toán đám mây và mạng, bảo mật chuỗi cung ứng phần mềm, bảo mật các hệ thống học máy và mô hình ngôn ngữ lớn (LLM), bảo mật IoT/hệ thống vật lý không gian mạng và phần cứng, các công nghệ tăng cường quyền riêng tư, cùng quản trị và pháp luật về an ninh mạng. Sinh viên đọc và phản biện các bài báo mới từ những hội nghị bảo mật hàng đầu, thực hành trong môi trường cô lập, và thực hiện dự án nghiên cứu theo nhóm nhằm tạo ra đóng góp kỹ thuật mới cùng một bài báo theo chuẩn hội nghị.]]',
+  skillList: '[[Exploitation &amp; mitigation · Fuzzing · Reverse engineering · Malware analysis · Cloud &amp; network defence · Supply-chain security · ML/LLM security · Hardware security · Privacy-enhancing technologies||Khai thác &amp; giảm thiểu · Fuzzing · Dịch ngược · Phân tích mã độc · Phòng thủ đám mây &amp; mạng · Bảo mật chuỗi cung ứng · Bảo mật ML/LLM · Bảo mật phần cứng · Công nghệ tăng cường quyền riêng tư]]',
+})}
+${course({
+  code: 'COMP5090', name: '[[Advanced Cryptography||Mật mã học nâng cao]]', meta: 'VinUniversity · 2026',
+  text: '[[A graduate course in advanced cryptography at VinUniversity.||Học phần mật mã học nâng cao bậc sau đại học tại VinUniversity.]]',
+})}
+${course({
   code: 'COMP4030', name: '[[Cybersecurity||An ninh mạng]]', meta: 'VinUniversity · 2026',
   text: '[[An updated cybersecurity course for 2026 at VinUniversity, building on adversarial thinking, secure system design, user authentication, cryptography and real-world threat analysis.||Học phần an ninh mạng cập nhật năm 2026 tại VinUniversity, xây dựng tư duy đối kháng, thiết kế hệ thống an toàn, xác thực người dùng, mật mã và phân tích mối đe dọa thực tế.]]',
 })}
 ${course({
   code: 'COMP4050', name: '[[Cryptography||Mật mã học]]', meta: 'VinUniversity · 2026',
   text: '[[An updated cryptography course for 2026, covering one-way functions, encryption, digital signatures, pseudo-random generation, zero-knowledge and secure protocols with rigorous proofs of security.||Học phần mật mã học cập nhật năm 2026, gồm hàm một chiều, mã hóa, chữ ký số, sinh số giả ngẫu nhiên, zero-knowledge và các giao thức an toàn cùng chứng minh bảo mật chặt chẽ.]]',
+})}
+${course({
+  code: 'COMP4870', name: '[[Internship for CS Students||Thực tập cho sinh viên Khoa học Máy tính]]', meta: 'VinUniversity',
+  text: '[[A professional structured internship in which students apply theoretical knowledge in real-world work environments and learn about companies they may want to join after graduation. Students discover or confirm their career interests, deepen their discipline-specific knowledge, and gain professional skills and connections with industry experts. Each student is guided by a company advisor or Principal Investigator (PI), an industry mentor or project researcher, and a faculty advisor, who together help them set SMART learning outcomes (specific, measurable, achievable, relevant and time-bound).||Chương trình thực tập chuyên nghiệp có cấu trúc, giúp sinh viên vận dụng kiến thức lý thuyết vào môi trường làm việc thực tế và tìm hiểu các doanh nghiệp mà các em có thể muốn gia nhập sau khi tốt nghiệp. Sinh viên khám phá hoặc khẳng định định hướng nghề nghiệp, đào sâu kiến thức chuyên ngành, đồng thời rèn luyện kỹ năng nghề nghiệp và xây dựng quan hệ với các chuyên gia trong ngành. Mỗi sinh viên được hướng dẫn bởi người hướng dẫn tại doanh nghiệp hoặc Trưởng nhóm nghiên cứu (PI), người cố vấn trong ngành hoặc nghiên cứu viên dự án, và giảng viên hướng dẫn; những người này cùng giúp sinh viên xây dựng mục tiêu học tập theo tiêu chí SMART (cụ thể, đo lường được, khả thi, phù hợp và có thời hạn).]]',
 })}
 ${course({
   code: 'COMP3050', name: '[[Networks||Mạng máy tính]]', meta: 'VinUniversity',
@@ -386,28 +399,28 @@ ${course({
   skillList: '[[Systems programming · Concurrency · Scheduling · Synchronization · Memory management · File systems · Security · Networking · Parallel &amp; distributed computing||Lập trình hệ thống · Tương tranh · Lập lịch · Đồng bộ hóa · Quản lý bộ nhớ · Hệ thống tệp · Bảo mật · Mạng · Tính toán song song &amp; phân tán]]',
 })}
 ${course({
-  name: '[[Cyber Security||An ninh mạng]]', meta: 'VinUniversity · 2025',
+  code: 'COMP4030', name: '[[Cyber Security||An ninh mạng]]', meta: 'VinUniversity · 2025',
   text: '[[Covers the technical and social understanding of why security and privacy matter, how to think adversarially, and how (and how not) to design systems and products: user authentication, cryptography, malware, behavioural economics in security, human factors, privacy and anonymity, side channels, decoys and deception, and adversarial modelling, grounded in real-world systems and attacks (Bitcoin, Stuxnet, retailer breaches, implantable medical devices, health apps).||Bao quát hiểu biết kỹ thuật và xã hội về tầm quan trọng của bảo mật và quyền riêng tư, về tư duy đối kháng, và về cách thiết kế (cũng như cách không nên thiết kế) hệ thống và sản phẩm: xác thực người dùng, mật mã, mã độc, kinh tế học hành vi trong bảo mật, yếu tố con người, quyền riêng tư và ẩn danh, kênh kề, mồi nhử và nghi binh, mô hình hóa đối kháng. Tất cả đặt trên nền các hệ thống và cuộc tấn công có thật: Bitcoin, Stuxnet, các vụ xâm nhập hệ thống bán lẻ, thiết bị y tế cấy ghép, ứng dụng sức khỏe.]]',
   skillList: '[[User authentication · Cryptography · Malware analysis · Human factors · Privacy · Side channels · Adversarial modeling · Cybersecurity ethics||Xác thực người dùng · Mật mã · Phân tích mã độc · Yếu tố con người · Quyền riêng tư · Kênh kề · Mô hình hóa đối kháng · Đạo đức an ninh mạng]]',
 })}
 ${course({
-  name: '[[Cryptography||Mật mã học]]', meta: 'VinUniversity · 2025',
+  code: 'COMP4050', name: '[[Cryptography||Mật mã học]]', meta: 'VinUniversity · 2025',
   text: '[[An introductory course in cryptography: one-way functions, encryption, digital signatures, pseudo-random number generation, zero-knowledge and basic protocols, with emphasis on fundamental notions and constructions with proofs of security based on precise definitions and assumptions.||Môn nhập môn mật mã học: hàm một chiều, mã hóa, chữ ký số, sinh số giả ngẫu nhiên, zero-knowledge và các giao thức cơ bản. Trọng tâm là các khái niệm và cấu trúc nền tảng cùng chứng minh tính bảo mật dựa trên định nghĩa và giả định chặt chẽ.]]',
   skillList: '[[One-way functions · Encryption · Digital signatures · Zero-knowledge · Security proofs||Hàm một chiều · Mã hóa · Chữ ký số · Zero-knowledge · Chứng minh bảo mật]]',
 })}
 ${course({
-  name: '[[Cyber Security Management||Quản lý An ninh mạng]]', meta: 'Deakin · 2023 · <strong>[[100% satisfaction||100% hài lòng]]</strong>',
+  code: 'SIT763', name: '[[Cyber Security Management||Quản lý An ninh mạng]]', meta: 'Deakin · 2023 · <strong>[[100% satisfaction||100% hài lòng]]</strong>',
   links: fb('feedback_SIT284_T1_2023.png', '[[Student comments||Nhận xét SV]]'),
   text: '[[Foundations of cyber security management for organisations: security assessment, policy development and risk management through methodological and procedural techniques: contingency planning, risk assessment, compliance standards, legal and ethical issues, SETA, incident response and auditing.||Nền tảng quản lý an ninh mạng cho tổ chức: đánh giá an ninh, xây dựng chính sách và quản lý rủi ro thông qua các kỹ thuật phương pháp luận và quy trình, gồm kế hoạch dự phòng, đánh giá rủi ro, tiêu chuẩn tuân thủ, vấn đề pháp lý và đạo đức, SETA, ứng phó sự cố và kiểm toán.]]',
 })}
 ${course({
-  name: '[[Cyber Security Analytics||Phân tích An ninh mạng]]', meta: 'Deakin · 2022-2023 · <strong>[[100% satisfaction||100% hài lòng]]</strong>',
+  code: 'SIT384', name: '[[Cyber Security Analytics||Phân tích An ninh mạng]]', meta: 'Deakin · 2022-2023 · <strong>[[100% satisfaction||100% hài lòng]]</strong>',
   links: fb('feedback_SIT_384_T1_2023.png', '[[Comments||Nhận xét]]') + fb('feedback_SIT_384_T1_2022.png', '[[More||Thêm]]'),
   text: '[[Tutor for the subject. Students learn the data-analytical methodologies used to investigate cyber security problems: processing and analysing data relevant to security systems and applications, and the scripting techniques and solutions required for data analytics in a cyber security context.||Trợ giảng môn học. Sinh viên học các phương pháp phân tích dữ liệu để nghiên cứu vấn đề an ninh mạng: xử lý và phân tích dữ liệu liên quan đến hệ thống, ứng dụng bảo mật, cùng các kỹ thuật lập trình và giải pháp phân tích dữ liệu trong bối cảnh an ninh mạng.]]',
   skillList: '[[Security · Machine Learning · Python · Artificial Intelligence||Bảo mật · Học máy · Python · Trí tuệ nhân tạo]]',
 })}
 ${course({
-  name: '[[Advanced Network Security||An ninh mạng nâng cao]]', meta: 'Deakin · 2022 · <strong>[[92.9% satisfaction||92,9% hài lòng]]</strong>',
+  code: 'SIT325', name: '[[Advanced Network Security||Bảo mật mạng nâng cao]]', meta: 'Deakin · 2022 · <strong>[[92.9% satisfaction||92,9% hài lòng]]</strong>',
   links: fb('feedback_SIT325_T2_2022.png', '[[Student comments||Nhận xét SV]]'),
   text: '[[Tutor for the subject. Gives network-security-minor students the advanced understanding of networks needed for success, covering advanced and emerging technologies such as Software-Defined Networks, IoT, and AI-based networking.||Trợ giảng môn học. Trang bị cho sinh viên chuyên ngành phụ an ninh mạng kiến thức nâng cao về mạng, bao gồm các công nghệ tiên tiến và mới nổi như Mạng định nghĩa bằng phần mềm (SDN), IoT và mạng dựa trên AI.]]',
   skillList: '[[5G · Network Security · IoT · Machine Learning · Python · Physical Security||5G · An ninh mạng · IoT · Học máy · Python · An ninh vật lý]]',
