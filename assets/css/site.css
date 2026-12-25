@@ -167,9 +167,18 @@ main:focus { outline: none; }
 .footer-links { display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-5); }
 .footer-links a { color: var(--ink-2); }
 .footer-legal { color: var(--slate); }
+/* Calligraphy scroll, hung like a small kakejiku with a rod top and bottom */
+.footer-scroll { position: relative; width: 76px; padding-block: 6px; }
+.footer-scroll::before, .footer-scroll::after { content: ''; position: absolute; left: -5px; right: -5px; height: 6px; border-radius: 3px; background: linear-gradient(180deg, #C89A6A, var(--bronze) 55%, #6E4325); }
+.footer-scroll::before { top: 0; }
+.footer-scroll::after { bottom: 0; }
+.footer-scroll img { display: block; width: 100%; height: auto; box-shadow: 0 12px 28px rgba(0, 0, 0, .35); transform-origin: 50% 0; transition: transform .6s var(--ease); }
+.footer-scroll:hover img { transform: rotate(-1.2deg); }
+@media (prefers-reduced-motion: reduce) { .footer-scroll img { transition: none; } .footer-scroll:hover img { transform: none; } }
 @media (min-width: 880px) {
-  .footer-inner { grid-template-columns: 1fr auto; align-items: end; }
-  .footer-legal { grid-column: 1 / -1; padding-top: var(--s-5); border-top: 1px solid var(--line); }
+  .footer-inner { grid-template-columns: auto 1fr auto; column-gap: var(--s-7); align-items: end; }
+  .footer-scroll { grid-row: 1 / span 2; align-self: center; width: 92px; }
+  .footer-legal { grid-column: 2 / -1; padding-top: var(--s-5); border-top: 1px solid var(--line); }
 }
 
 .back-to-top { position: fixed; right: var(--s-5); bottom: var(--s-5); z-index: 40; display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--s-4); background: var(--ivory); color: var(--ink); border: 1px solid var(--line-strong); border-radius: 999px; font-size: .8125rem; font-weight: 500; text-decoration: none; opacity: 0; visibility: hidden; transform: translateY(8px); transition: opacity .2s var(--ease), transform .2s var(--ease), visibility .2s; }
@@ -364,6 +373,17 @@ main:focus { outline: none; }
 .contact-strip .contact-tel, .contact-strip .contact-emails a { color: var(--on-dark); text-decoration-color: rgba(255, 255, 255, .25); }
 .contact-strip .contact-tel:hover, .contact-strip .contact-emails a:hover { color: var(--bronze-light); text-decoration-color: currentColor; }
 .site-footer { background: var(--navy-deep); color: var(--on-dark); border-top: 0; }
+/* Ngọc Lũ drum face (real pattern) as a watermark behind the whole site.
+   The image is orange line work on white: multiply drops the white on light sections,
+   and in the dark footer an inverted copy is screened so the lines read as warm bronze. */
+body::before { content: ''; position: fixed; z-index: -1; top: 50%; left: 50%; width: max(104vw, 104vh); aspect-ratio: 1; transform: translate(-50%, -50%); background: url('/assets/img/drum.webp') center / contain no-repeat; mix-blend-mode: multiply; opacity: .14; pointer-events: none; }
+.block--white { background: rgba(255, 255, 255, .5); }
+.block--ivory { background: transparent; }
+.site-footer { position: relative; overflow: hidden; isolation: isolate; }
+.site-footer::before { content: ''; position: absolute; z-index: -1; top: 50%; left: 50%; width: max(104vw, 104vh); aspect-ratio: 1; transform: translate(-50%, -50%); background: url('/assets/img/drum.webp') center / contain no-repeat; filter: invert(1) hue-rotate(180deg); mix-blend-mode: screen; opacity: .22; pointer-events: none; }
+.footer-credit { font-size: .75rem; }
+.footer-credit a { color: inherit; }
+@media print { body::before, .site-footer::before { display: none; } }
 .site-footer .footer-label, .site-footer .footer-legal { color: var(--on-dark-2); }
 .site-footer .footer-links a { color: var(--on-dark); text-decoration-color: rgba(255, 255, 255, .25); }
 .site-footer .footer-links a:hover { color: var(--bronze-light); }

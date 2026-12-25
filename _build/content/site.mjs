@@ -18,6 +18,15 @@ export const SITE = {
     height: 1242,
   },
   ogImage: '/assets/img/og-default.jpg',
+  // Red calligraphy scroll shown in the footer: 大展鴻圖, Year of the Horse (丙午), by Minh Đức.
+  scroll: {
+    alt: {
+      en: 'Calligraphy scroll 大展鴻圖 (“may great plans unfold”), Year of the Horse 2026, written by Minh Đức',
+      vi: 'Thư pháp 大展鴻圖 (Đại triển hồng đồ), năm Bính Ngọ 2026, Minh Đức viết',
+    },
+    width: 240,
+    height: 521,
+  },
 };
 
 export const PHONE = { display: '0909 39 9988', tel: '0909399988', apps: 'Zalo, Viber, Telegram, WhatsApp, WeChat' };

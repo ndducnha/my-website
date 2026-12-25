@@ -78,9 +78,10 @@ function footer(lang) {
   const links = [...SOCIAL.map((s) => `<li><a href="${esc(s.url)}">${s.label}</a></li>`), `<li><a href="${SITE.url}/">${SITE.url.replace("https://", "")}</a></li>`].join('');
   return `<footer class="site-footer">
   <div class="container footer-inner">
-    <p class="footer-name">${SITE.name[lang]}</p>
+    <figure class="footer-scroll"><picture><source type="image/avif" srcset="/assets/img/scroll-120.avif 1x, /assets/img/scroll-240.avif 2x"><img src="/assets/img/scroll-240.jpg" srcset="/assets/img/scroll-120.jpg 1x, /assets/img/scroll-240.jpg 2x" width="${SITE.scroll.width}" height="${SITE.scroll.height}" alt="${esc(L(SITE.scroll.alt, lang))}" loading="lazy" decoding="async"></picture></figure>
+    <p class="footer-name">${SITE.name[lang]} (Kim Văn)</p>
     <div class="footer-social"><span class="footer-label">${t(lang, 'social')}</span><ul class="footer-links">${links}</ul></div>
-    <p class="footer-legal">© <span data-year>${year}</span> · ${L(SITE.location, lang)}</p>
+    <p class="footer-legal">© <span data-year>${year}</span> · ${L(SITE.location, lang)}<br><span class="footer-credit">${t(lang, 'drumCredit')}, <a href="https://commons.wikimedia.org/wiki/File:Hoavantrongdong.jpg">Minh96yeuha69</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a></span></p>
   </div>
 </footer>
 <a class="back-to-top" href="#top" data-back-to-top>${t(lang, 'top')}</a>`;
