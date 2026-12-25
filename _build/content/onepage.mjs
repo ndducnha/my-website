@@ -43,17 +43,11 @@ const hero = (lang) => `
 <section class="hero" id="hero" aria-labelledby="hero-h">
   <div class="container hero-grid">
     <div class="hero-text">
-      <a class="hero-news" href="#cylab">
-        <span class="tag tag--accent">[[New · 01/2027||Mới · 01/2027]]</span>
-        <span class="hero-news-title">[[Launching <strong>VinSOC CyLab</strong>, the Cybersecurity Testing Laboratory||Ra mắt <strong>VinSOC CyLab</strong> – Phòng thí nghiệm Kiểm thử An ninh mạng]]</span>
-        <span class="hero-news-meta">[[Co-Director · VinSOC × VinUni, within V-RIC · 7th floor, Research Complex, VinUniversity, Gia Lam, Hanoi||Đồng Giám đốc · VinSOC × VinUni, trong V-RIC · Tầng 7, Tòa nhà Research Complex, VinUniversity, Gia Lâm, Hà Nội]]</span>
-        <span class="hero-news-arrow" aria-hidden="true">→</span>
-      </a>
       <h1 class="hero-name" id="hero-h">[[Dr.||TS.]] Nguyễn Đình<br><em>Đức Nhã</em></h1>
       <p class="hero-position">Tony · [[Ph.D. in Cybersecurity||Tiến sĩ An ninh mạng]]</p>
       <ul class="hero-roles">
         <li><strong>[[Assistant Professor, Computer Science (Cybersecurity, AI)||Giảng viên ngành Khoa học Máy tính (An ninh mạng, AI)]]</strong> · VinUniversity</li>
-        <li><strong>[[Co-Director||Đồng Giám đốc]]</strong> · VinSOC CyLab</li>
+        <li><strong>[[Co-Director||Đồng Giám đốc]]</strong> · [[VinSOC CyLab – Cybersecurity Testing Laboratory (VinSOC × VinUniversity)||VinSOC CyLab – Phòng thí nghiệm Kiểm thử An ninh mạng (VinSOC × VinUni)]]</li>
         <li><strong>[[Head of the Southern Regional Representative Office &amp; Head of Innovation||Trưởng Văn phòng Đại diện khu vực phía Nam, kiêm Lãnh đạo Đổi mới Sáng tạo]]</strong> · [[National Center for Barcode and Traceability (NCBT)||Trung tâm Mã số Mã vạch Truy xuất Nguồn gốc Quốc gia (NCBT)]]</li>
         <li><strong>[[Editorial Board Member||Thành viên Hội đồng Biên tập]]</strong> · <i>Wireless Networks</i> (Springer Nature)</li>
         <li><strong>[[President, Scientific Council||Chủ tịch Hội đồng Khoa học]]</strong> · [[Institute of Digital Transformation Research &amp; Application (IDT) under VUSTA||Viện Nghiên cứu Ứng dụng và Chuyển đổi số (IDT) thuộc VUSTA]]</li>
