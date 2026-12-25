@@ -40,7 +40,7 @@ export function personJsonLd(lang) {
     worksFor: [
       { '@type': 'CollegeOrUniversity', name: 'VinUniversity', url: 'https://vinuni.edu.vn' },
       { '@type': 'GovernmentOrganization', name: 'National Center for Barcode and Traceability (NCBT)' },
-      { '@type': 'ResearchOrganization', name: 'VinSOC CyLab', description: 'Cybersecurity Testing Laboratory, a VinSOC and VinUniversity initiative within V-RIC' },
+      { '@type': 'ResearchOrganization', name: 'CyLab', description: 'Formed by VinSOC and VinUniversity within the Vingroup Research & Innovation Complex (V-RIC)' },
     ],
     alumniOf: [
       { '@type': 'CollegeOrUniversity', name: 'Deakin University' },
