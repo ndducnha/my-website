@@ -14,8 +14,8 @@ export const NAV = [
   ['service', '[[Contributions||Đóng góp]]'],
   ['professional-experience', '[[Experience||Kinh nghiệm]]'],
   ['teaching', '[[Teaching||Giảng dạy]]'],
-  ['areas-of-interest', '[[Interests||Lĩnh vực]]'],
   ['publications', '[[Publications||Công bố]]'],
+  ['areas-of-interest', '[[Interests||Lĩnh vực]]'],
   ['work', '[[Work with me||Hợp tác]]'],
 ].map(([id, label]) => ({ id, label }));
 
@@ -424,7 +424,7 @@ ${course({
 /* ---------------------------------------------------------- 07 Interests */
 
 const interests = section({
-  id: 'areas-of-interest', title: '[[Areas of Interest||Lĩnh vực quan tâm]]',
+  id: 'areas-of-interest', title: '[[Areas of Interest||Lĩnh vực quan tâm]]', tone: 'ivory',
   lede: '[[Research frontiers in service of a secure, intelligent future.||Những hướng nghiên cứu vì một tương lai thông minh và an toàn.]]',
   body: `
 <ol class="interest-grid">
@@ -478,7 +478,7 @@ const scholar = profile('scholar');
 const orcid = profile('orcid');
 
 const publications = section({
-  id: 'publications', title: '[[Publications||Công bố khoa học]]', tone: 'ivory',
+  id: 'publications', title: '[[Publications||Công bố khoa học]]',
   lede: '[[A growing library of peer-reviewed research in the world\'s top venues.||Một thư viện nghiên cứu bình duyệt không ngừng mở rộng trên các tạp chí và hội nghị hàng đầu thế giới.]]',
   body: `
 <div class="prose">
@@ -675,4 +675,4 @@ const work = section({
 <p class="closing">[[Thank you for visiting my website.||Cảm ơn bạn đã ghé thăm trang cá nhân của tôi.]]</p>`,
 });
 
-export const body = (lang) => [hero(lang), biography, education, awards, service, experience, teaching, interests, publications, work].join('\n');
+export const body = (lang) => [hero(lang), biography, education, awards, service, experience, teaching, publications, interests, work].join('\n');
