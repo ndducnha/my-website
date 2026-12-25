@@ -48,6 +48,7 @@ img, picture { display: block; max-width: 100%; height: auto; }
 ul, ol { padding: 0; list-style: none; }
 h1, h2, h3 { font-weight: 400; line-height: 1.15; text-wrap: balance; }
 p { text-wrap: pretty; }
+main p, main li { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
 strong { font-weight: 600; }
 em, i { font-style: italic; }
 figure { margin: 0; }
